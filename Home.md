@@ -2,7 +2,7 @@
 
 # Deliverables
  
-1. [Sprint 0: Definición del proyecto ]()
+1. [Sprint 0: Definición del proyecto ](sprint_0)
  
 # Reports
  
