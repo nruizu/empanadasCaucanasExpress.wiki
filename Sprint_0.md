@@ -171,7 +171,7 @@ Todas las historias de usuario se encuentran en el [Backlog](https://github.com/
 * **Épica 4: Supervisión y toma de decisiones**
 * **Épica 5: Integraciones y soporte del sistema**
 
-## Sprint-1 Planning
+## 3.3 Sprint-1 Planning
 Todas las historias de usuario que se planean desarrollar durante el sprint-1 se encuentran en el [Backlog](https://github.com/users/nruizu/projects/2) del proyecto bajo el label *Sprint-1*. Dentro de cada una se encuentran los elementos requeridos: Lista de tareas que se deben de cumplir, criterios de aceptación, estimación de esfuerzo, responsable.
 
 # Arquitectura
