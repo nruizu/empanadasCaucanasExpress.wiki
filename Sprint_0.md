@@ -176,11 +176,91 @@ Todas las historias de usuario que se planean desarrollar durante el sprint-1 se
 
 # Arquitectura
 
-## Alcance
+# Alcance
 
-## Dimensiones del sistema y Requisitos no funcionales
+Durante el desarrollo del proyecto se tiene proyectado la entrega de una aplicación que permita una visualización del negocio más adecuada, en la cual se observen claramente los productos ofrecidos, los canales oficiales del negocio, la ubicación y la información histórica del lugar. 
 
-## Modelo del dominio
+Además de esto, también se proyecta que la aplicación proporcione un sistema de pedidos para recoger en tienda completamente funcional por medio de un sistema de colas y cálculo de tiempo estimado. También se desarrollará un sistema de pedidos a domicilio que tendrá una funcionalidad limitada en cuanto al sistema de pagos se refiere, puesto que dentro del negocio se deberá evaluar si las comisiones que presentan las pasarelas de pagos son aceptables para la implementación dentro de la página. A pesar de esto, se podrá hacer uso del sistema de domicilios por medio del uso del pago contra entrega.
+
+La aplicación también le permitirá al administrador del negocio modificar la cantidad y los productos ofrecidos así como monitorear los pedidos realizados y tendrá disponible una vía de comunicación directa con el cliente en caso de ser necesario.
+
+Finalmente en cuanto al despliegue se proyecta el uso de nube en AWS usando los recursos proporcionados por la universidad. Para un uso posterior de la aplicación el negocio deberá decidir si invierte o no en un sistema en nube como AWS o GCP además de la compra de un dominio propio.
+
+# Dimensiones del sistema y requisitos no funcionales
+
+### Dimensiones del sistema
+
+- Entre 50 y 100 usuarios concurrentes como máximo en horas pico tales como desayuno o cena.
+- Máximo de 50 peticiones por segundo con un promedio de 10 peticiones por segundo.
+- Entre 100 y 300 pedidos al día con un estimado de 20 pedidos en simultáneo como máximo durante las horas pico.
+- Entre 5GB y 20GB de almacenamiento para pedidos e imágenes de la página.
+
+### Requisitos no funcionales
+
+- **RNF-01:** El sistema debe procesar el 95% de las peticiones en menos de 2 segundos, soportando una carga máxima de 50 peticiones por segundo y 100 usuarios concurrentes.
+- **RNF-02:** El sistema debe tener una disponibilidad del 99%, con un máximo de 4 horas de mantenimiento mensual programado.
+- **RNF-03:** El tiempo máximo de recuperación ante fallos debe ser igual o inferior a 30 minutos.
+- **RNF-04:** Todas las comunicaciones deben estar cifradas mediante el protocolo **HTTPS**.
+- **RNF-05:** El sistema debe cumplir con la Ley 1581 de 2012 (Protección de Datos Personales en Colombia) y sus decretos reglamentarios.
+- **RNF-06:** El sistema debe validar todas las entradas de datos para prevenir ataques de ****SQL Injection y XSS.
+- **RNF-07:** La interfaz debe ser responsiva, adaptándose sin pérdida de funcionalidad a pantallas con un ancho mínimo de 320px.
+
+# Modelado de dominio
+
+### 1. Usuario
+
+Representa a los clientes, administradores y repartidores del sistema.
+
+Permite:
+
+- Registro y autenticación
+- Comunicación con el negocio
+- Acceso a pedidos y datos personales
+
+### 2. Producto
+
+Representa los productos disponibles en el catálogo.
+
+Permite:
+
+- Visualizar y administrar el catálogo
+
+### 3. Carrito
+
+Almacena temporalmente los productos seleccionados por el cliente antes de confirmar el pedido.
+
+Permite:
+
+- Agregar, modificar y eliminar productos
+- Preparar el pedido
+
+### 4. CarritoProducto
+
+Entidad intermedia entre Carrito y Producto.
+
+Permite:
+
+- Gestionar cantidades de productos en el carrito
+
+### 5. Orden
+
+Representa el pedido confirmado por el cliente.
+
+Permite:
+
+- Consultar estado
+- Programar pedidos
+- Registrar historial
+- Visualizar pedidos
+
+### 6. Pago
+
+Gestiona la información relacionada con el pago del pedido.
+
+Permite:
+
+- Registrar transacciones
+- Confirmar pedidos
 
 ## Descripción de los componentes
 
