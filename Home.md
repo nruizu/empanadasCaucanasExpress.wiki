@@ -19,8 +19,8 @@
 
 ## 3. Activities
 
-   1. 
-   2. 
+   1. [Story Mapping: E-Commerce Empanadas Express](UserStoryMapping)
+   2. [Sesión de Poker Planning - Sprint #1](Pokerplanning_Sprint‐1)
    3. 
    4. 
 
