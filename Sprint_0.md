@@ -32,6 +32,8 @@ Con la implementación de este e-commerce, Empanadas Express El Retiro podrá po
 
 ## 1.3 Público objetivo y contexto
 
+#### [Diagrama de Contexto](https://miro.com/app/board/uXjVGDqk0QU=/?share_link_id=271829312394)
+
 #### Usuarios:
 
 **Usuarios finales (clientes):** Personas que desean comprar productos de Empanadas Express de manera rápida y sencilla desde su teléfono móvil o computador. Estos usuarios utilizan el sistema para consultar el catálogo de productos, realizar pedidos a domicilio o programar pedidos para recoger en la sede ubicada en El Retiro, Antioquia.
@@ -162,8 +164,15 @@ Para la elicitación de requerimientos funcionales se utilizaron entrevistas con
 ## 3.1 Story mapping
 
 ## 3.2 Backlog
+Todas las historias de usuario se encuentran en el [Backlog](https://github.com/users/nruizu/projects/2) del proyecto. Las épicas también se encuentran consignadas en el backlog a través de *labels*, los cuales son:
+* **Épica 1: Gestión de pedidos por parte del cliente**
+* **Épica 2: Gestión administrativa del sistema**
+* **Épica 3: Gestión de domicilios y reparto**
+* **Épica 4: Supervisión y toma de decisiones**
+* **Épica 5: Integraciones y soporte del sistema**
 
-## Sprint 1 Planning
+## Sprint-1 Planning
+Todas las historias de usuario que se planean desarrollar durante el sprint-1 se encuentran en el [Backlog](https://github.com/users/nruizu/projects/2) del proyecto bajo el label *Sprint-1*. Dentro de cada una se encuentran los elementos requeridos: Lista de tareas que se deben de cumplir, criterios de aceptación, estimación de esfuerzo, responsable.
 
 # Arquitectura
 
