@@ -180,7 +180,7 @@ Todas las historias de usuario que se planean desarrollar durante el sprint-1 se
 
 # Arquitectura
 
-# Alcance
+## Alcance
 
 Durante el desarrollo del proyecto se tiene proyectado la entrega de una aplicación que permita una visualización del negocio más adecuada, en la cual se observen claramente los productos ofrecidos, los canales oficiales del negocio, la ubicación y la información histórica del lugar. 
 
@@ -190,7 +190,7 @@ La aplicación también le permitirá al administrador del negocio modificar la 
 
 Finalmente en cuanto al despliegue se proyecta el uso de nube en AWS usando los recursos proporcionados por la universidad. Para un uso posterior de la aplicación el negocio deberá decidir si invierte o no en un sistema en nube como AWS o GCP además de la compra de un dominio propio.
 
-# Dimensiones del sistema y requisitos no funcionales
+## Dimensiones del sistema y requisitos no funcionales
 
 ### Dimensiones del sistema
 
@@ -209,64 +209,46 @@ Finalmente en cuanto al despliegue se proyecta el uso de nube en AWS usando los 
 - **RNF-06:** El sistema debe validar todas las entradas de datos para prevenir ataques de SQL Injection y XSS.
 - **RNF-07:** La interfaz debe ser responsiva, adaptándose sin pérdida de funcionalidad a pantallas con un ancho mínimo de 320px.
 
-# Modelado de dominio
+## Modelado de dominio
 
 ### Diagrama de clases
 
 <img width="740" height="611" alt="diagrama_clases" src="https://github.com/user-attachments/assets/fa25e76f-df62-471f-873b-5c50bf7eb312" />
 
-### 1. Usuario
+**1. Usuario**
 
 Representa a los clientes, administradores y repartidores del sistema.
-
-Permite:
-
 - Registro y autenticación
 - Comunicación con el negocio
 - Acceso a pedidos y datos personales
 
-### 2. Producto
+**2. Producto**
 
 Representa los productos disponibles en el catálogo.
-
-Permite:
-
 - Visualizar y administrar el catálogo
 
-### 3. Carrito
+**3. Carrito**
 
 Almacena temporalmente los productos seleccionados por el cliente antes de confirmar el pedido.
-
-Permite:
-
 - Agregar, modificar y eliminar productos
 - Preparar el pedido
 
-### 4. CarritoProducto
+**4. CarritoProducto**
 
 Entidad intermedia entre Carrito y Producto.
-
-Permite:
-
 - Gestionar cantidades de productos en el carrito
 
-### 5. Orden
+**5. Orden**
 
 Representa el pedido confirmado por el cliente.
-
-Permite:
-
 - Consultar estado
 - Programar pedidos
 - Registrar historial
 - Visualizar pedidos
 
-### 6. Pago
+**6. Pago**
 
 Gestiona la información relacionada con el pago del pedido.
-
-Permite:
-
 - Registrar transacciones
 - Confirmar pedidos
 
