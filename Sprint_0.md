@@ -125,6 +125,8 @@ Con la implementación de este e-commerce, Empanadas Express El Retiro podrá po
 
 ## 2.1 Requisitos funcionales
 
+#### [Evidencias](https://drive.google.com/drive/u/2/folders/1-W8nISIKJ0xcuRqLgkJvqHOKJJPmbLYF)
+
 Para la elicitación de requerimientos funcionales se utilizaron entrevistas con el Product Owner, observación del proceso actual de ventas y análisis de sistemas similares (análisis de la competencia). Las actividades se realizaron durante la fase de planeación del proyecto y establecimiento resultados esperados con el product owner, con la participación de la administradora de Empanadas Express (product owner) y el equipo de desarrollo (Nicolás, Maria Clara, Alejandro). Como resultado, se identificaron los principales requerimientos del sistema, presentes en este backlog.
 
 * RF-01: El sistema debe permitir al cliente visualizar el catálogo de productos.
