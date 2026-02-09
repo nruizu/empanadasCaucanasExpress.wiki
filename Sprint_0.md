@@ -279,6 +279,7 @@ Finalmente en cuanto al despliegue se proyecta el uso de nube en AWS usando los 
 
 ## Diagrama de componentes
 
+<img width="686" height="633" alt="Diagrama_componentes_P2" src="https://github.com/user-attachments/assets/35607541-8777-41c5-971f-b624f0a239de" />
 
 # Diseño de interfaces
 
