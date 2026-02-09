@@ -206,7 +206,7 @@ Finalmente en cuanto al despliegue se proyecta el uso de nube en AWS usando los 
 - **RNF-03:** El tiempo máximo de recuperación ante fallos debe ser igual o inferior a 30 minutos.
 - **RNF-04:** Todas las comunicaciones deben estar cifradas mediante el protocolo **HTTPS**.
 - **RNF-05:** El sistema debe cumplir con la Ley 1581 de 2012 (Protección de Datos Personales en Colombia) y sus decretos reglamentarios.
-- **RNF-06:** El sistema debe validar todas las entradas de datos para prevenir ataques de ****SQL Injection y XSS.
+- **RNF-06:** El sistema debe validar todas las entradas de datos para prevenir ataques de SQL Injection y XSS.
 - **RNF-07:** La interfaz debe ser responsiva, adaptándose sin pérdida de funcionalidad a pantallas con un ancho mínimo de 320px.
 
 # Modelado de dominio
