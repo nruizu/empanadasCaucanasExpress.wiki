@@ -22,7 +22,7 @@ Los siguientes requisitos basados en las historias de usuario son los que se tra
 | HU 5: Programar pedido para fecha futura     | 4                           | 5                         | Es muy parecido a la HU #4 solo que para este tenemos ya manejamos una vista calendario no solo del día, sino hasta de un mes entero, por lo que creemos tenemos que manejar una comunicación asíncrona y ponerlo "pendientes" solo cuando se acerque la fecha o el día de recogida del pedido |
 | HU 6: Visualizar valor total del pedido    | 2                           | 1                         | Implementación muy sencilla desde el backend y un script que haga la suma de todos los precios de un pedido       |
 | HU 8: Visualizar pedidos realizados  | 5                           | 6                         | Tenemos dudas de cómo vamos a guardar el historial en la base de datos, pues aún no sabemos si vamos a utilizar una relacional o no-relacional, y cómo luciría la tabla de pedidos dentro de la misma  |
-|HU 10: Gestionar catálogo de productos | 3                           | 5                         | Nos surge la misma duda que en la HU #8, y es que motor y que tipo de bases de datos vamos a usar dentro del proyecto, y la integración misma dentro del sistema E-Commerce   |
+|HU 10: Gestionar catálogo de productos | 3                           | 5                         | Nos surge la misma duda que en la HU #8, y es qué motor y qué tipo de bases de datos vamos a usar a lo largo del proyecto, y la integración misma dentro del sistema E-Commerce |
 
 
 
