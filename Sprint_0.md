@@ -215,28 +215,28 @@ Finalmente en cuanto al despliegue se proyecta el uso de nube en AWS usando los 
 
 <img width="740" height="611" alt="diagrama_clases" src="https://github.com/user-attachments/assets/fa25e76f-df62-471f-873b-5c50bf7eb312" />
 
-**1. Usuario: ** Representa a los clientes, administradores y repartidores del sistema.
+**1. Usuario:** Representa a los clientes, administradores y repartidores del sistema.
 - Registro y autenticación
 - Comunicación con el negocio
 - Acceso a pedidos y datos personales
 
-**2. Producto: ** Representa los productos disponibles en el catálogo.
+**2. Producto:** Representa los productos disponibles en el catálogo.
 - Visualizar y administrar el catálogo
 
-**3. Carrito: ** Almacena temporalmente los productos seleccionados por el cliente antes de confirmar el pedido.
+**3. Carrito:** Almacena temporalmente los productos seleccionados por el cliente antes de confirmar el pedido.
 - Agregar, modificar y eliminar productos
 - Preparar el pedido
 
-**4. CarritoProducto: ** Entidad intermedia entre Carrito y Producto.
+**4. CarritoProducto:** Entidad intermedia entre Carrito y Producto.
 - Gestionar cantidades de productos en el carrito
 
-**5. Orden: ** Representa el pedido confirmado por el cliente.
+**5. Orden:** Representa el pedido confirmado por el cliente.
 - Consultar estado
 - Programar pedidos
 - Registrar historial
 - Visualizar pedidos
 
-**6. Pago: ** Gestiona la información relacionada con el pago del pedido.
+**6. Pago:** Gestiona la información relacionada con el pago del pedido.
 - Registrar transacciones
 - Confirmar pedidos
 
