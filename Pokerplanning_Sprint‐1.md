@@ -32,4 +32,4 @@ Durante la sesión se discutió que algunas historias de usuario no estaban defi
 ## Acciones a Tomar
 - Revisar las historias de usuario 8 y 10 para aclarar el manejo de la información del sistema (Bases de datos) y aclarar con el product owner qué tipo de datos quieren que se manejen al interior del sistema.
 - Aclarar con el product owner que no contamos con los recursos como para llevar una pasarela de pagos (Ej. PSE) a producción, a menos que esté interesado en adquirirla, y que por el momento y por lo que corre del proyecto todas serán pruebas simuladas en entornos controlados.
-- Aclarar mejor los criterios de aceptación para la HU #5, pues no se tiene claridad cuando se habla de *"validar fechas permitidas"*.
+- Aclarar mejor los criterios de aceptación para la HU #5, pues no se tiene suficiente claridad cuando se habla de *"validar fechas permitidas"*, cómo se haría esto? Qué tarea se debe cumplir para lograrlo?.
