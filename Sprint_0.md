@@ -26,9 +26,9 @@ Con la implementación de este e-commerce, Empanadas Express El Retiro podrá po
 
 | Integrante del equipo | Rol                                             | Correo                  | Foto |
 | --------------------- | ----------------------------------------------- | ----------------------- | ---- |
-| Nicolás Ruíz          | Arquitecto software, desarrollador (full stack) | ahinestrog@eafit.edu.co |      |
-| María Clara Medina    | Diseñadora UI/UX, desarrollador (full stack)    | mcmedinag@eafit.edu.co  |      |
-| Alejandro HInestroza  | Scrum master, desarrollador (full stack)        | nruizu@eafit.edu.co     |      |
+| Nicolás Ruíz          | Arquitecto software, desarrollador (full stack) | nruizu@eafit.edu.co     |https://drive.google.com/file/d/1jzzjSxCsQRrRMGlAyjmXX9LARizRfXXq/view?usp=sharing      |
+| María Clara Medina    | Diseñadora UI/UX, desarrollador (full stack)    | mcmedinag@eafit.edu.co  |https://drive.google.com/file/d/1dDVU4dwUXM1iSRHsrbD456tz71pSmffz/view?usp=sharing      |
+| Alejandro HInestroza  | Scrum master, desarrollador (full stack)        | ahinestrog@eafit.edu.co |https://drive.google.com/file/d/1Qrj0Zsr3uYWSjA9fpDEfcbI9-wJ8UV6W/view?usp=sharing      |
 
 ## 1.3 Público objetivo y contexto
 
