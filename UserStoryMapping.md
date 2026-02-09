@@ -1,1 +1,1 @@
-Hola
+El User Story Mapping para la propuesta de solución software para empanadas express se realizó en Miro. Lo pueden encontrar [aquí](https://miro.com/app/board/uXjVGDHZIhM=/?share_link_id=463323751816).
