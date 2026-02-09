@@ -163,6 +163,8 @@ Para la elicitación de requerimientos funcionales se utilizaron entrevistas con
 
 ## 3.1 Story mapping
 
+#### [User Story Mapping](https://miro.com/app/board/uXjVGDHZIhM=/?share_link_id=463323751816)
+
 ## 3.2 Backlog
 Todas las historias de usuario se encuentran en el [Backlog](https://github.com/users/nruizu/projects/2) del proyecto. Las épicas también se encuentran consignadas en el backlog a través de *labels*, los cuales son:
 * **Épica 1: Gestión de pedidos por parte del cliente**
