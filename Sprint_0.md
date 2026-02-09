@@ -245,26 +245,32 @@ Finalmente en cuanto al despliegue se proyecta el uso de nube en AWS usando los 
 **1. Cuenta:** Administra la información de los usuarios y el proceso de autenticación.
 - Django Auth
 - SQLite o PostgreSQL
+
 **2. Restaurante:** Gestiona la información del restaurante y el catálogo de productos ofrecidos.
 - Django REST Framework
 - PostgreSQL
 - API REST
+
 **3. Orden:** Administra el ciclo de vida de los pedidos.
 - Django
 - API REST
+
 **4. Pago:** Gestiona el procesamiento y la validación de los pagos.
 - Stripe, PayU o MercadoPago.
 - HTTPS
 - API REST
+
 **5. Mapa:** Proporciona servicios de ubicación y rutas.
 - Google Maps API o Mapbox
 - GPS
 - API REST
+
 **6. Notificacion:** Envía información al usuario sobre el estado del pedido.
 - Firebase Cloud Messaging
 - Google Reminders
 - SMTP
 - Twilio
+
 **7. Reporte:** Genera información histórica y reportes administrativos.
 - Pandas
 - NumPy
