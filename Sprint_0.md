@@ -284,6 +284,8 @@ Finalmente en cuanto al despliegue se proyecta el uso de nube en AWS usando los 
 # Diseño de interfaces
 
 ## Prototipo
+Este es el prototipo interactivo creado en Figma 
+https://www.figma.com/make/mNRLyfXu3oDhmeFoZ5cqVR/E-commerce-website-mockup?t=PIUtE8bYuSqb20UG-1
 
 ## Prueba de prototipo
 
