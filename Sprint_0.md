@@ -213,7 +213,7 @@ Finalmente en cuanto al despliegue se proyecta el uso de nube en AWS usando los 
 
 ### Diagrama de clases
 
-<img width="740" height="611" alt="diagrama_clases" src="https://github.com/user-attachments/assets/fa25e76f-df62-471f-873b-5c50bf7eb312" />
+<img width="812" height="679" alt="image" src="https://github.com/user-attachments/assets/979c85d5-3b62-4a11-92c7-6a1dfd06146f" />
 
 **1. Usuario:** Representa a los clientes, administradores y repartidores del sistema.
 - Registro y autenticación
