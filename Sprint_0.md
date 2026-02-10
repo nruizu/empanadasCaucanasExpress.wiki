@@ -248,7 +248,7 @@ Finalmente en cuanto al despliegue se proyecta el uso de nube en AWS usando los 
 
 **2. Restaurante:** Gestiona la información del restaurante y el catálogo de productos ofrecidos.
 - Django REST Framework
-- PostgreSQL
+- SQLite o PostgreSQL
 - API REST
 
 **3. Orden:** Administra el ciclo de vida de los pedidos.
@@ -275,7 +275,7 @@ Finalmente en cuanto al despliegue se proyecta el uso de nube en AWS usando los 
 - Pandas
 - NumPy
 - Matplotlib o Seaborn
-- PostgreSQL
+- SQLite o PostgreSQL
 
 ## Diagrama de componentes
 
