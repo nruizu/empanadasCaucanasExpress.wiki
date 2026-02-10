@@ -294,7 +294,3 @@ Sería hacer los cambios en  colores : mostaza y fondo de madera. Agregar un bot
 
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/fedf17d9-25a0-4539-9b27-9dd156518803" />
-
-Evidencia de reunión:
-
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/fdcc09ea-b3eb-4219-ab0a-5767acc89ea6" />
