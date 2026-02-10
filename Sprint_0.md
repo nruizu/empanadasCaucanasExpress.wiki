@@ -291,9 +291,8 @@ https://www.figma.com/make/mNRLyfXu3oDhmeFoZ5cqVR/E-commerce-website-mockup?t=PI
 Se realizó una prueba del prototipo con el product owner, y estos fueron sus comentarios : 
 "Me gustó lo que vi 
 Sería hacer los cambios en  colores : mostaza y fondo de madera. Agregar un botón de acceso directo a WhatsApp y especificar el método de pago"
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/fedf17d9-25a0-4539-9b27-9dd156518803" />
 
-<img width="1280" height="826" alt="image" src="https://github.com/user-attachments/assets/fedf17d9-25a0-4539-9b27-9dd156518803" />
+Evidencia de reunión:
 
-Evidencia de reunión : 
-<img width="1280" height="724" alt="image" src="https://github.com/user-attachments/assets/fdcc09ea-b3eb-4219-ab0a-5767acc89ea6" />
-
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/fdcc09ea-b3eb-4219-ab0a-5767acc89ea6" />
