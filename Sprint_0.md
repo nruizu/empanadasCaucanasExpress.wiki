@@ -3,14 +3,14 @@
 ## 1.1 Descripción del problema y la solución software
 
 #### Problema
-Empanadas Express El Retiro es un negocio dedicado a la venta de productos de comida, ubicado en el municipio de El Retiro, Antioquia. Actualmente, la empresa realiza sus ventas principalmente de manera presencial en su punto físico, representando aproximadamente el 90% de sus ingresos, mientras que los pedidos a domicilio se gestionan de forma manual a través de un número de WhatsApp.
+Empanadas Caucanas Express cede  El Retiro, es un negocio dedicado a la venta de productos de comida, ubicado en el municipio de El Retiro, Antioquia. Actualmente, la empresa realiza sus ventas principalmente de manera presencial en su punto físico, representando aproximadamente el 90% de sus ingresos, mientras que los pedidos a domicilio se gestionan de forma manual a través de un número de WhatsApp.
 
 El negocio no cuenta con una página adecuada para la venta y promoción de sus productos, ni con un uso estratégico de sus redes sociales, limitándose a una cuenta de Instagram que no se utiliza de manera efectiva para atraer, informar o fidelizar clientes. Lo que dificulta la comunicación cercana con clientes potenciales y reduce las oportunidades de crecimiento de la marca.
 
 El proceso actual de pedidos a domicilio presenta múltiples inconvenientes, tales como errores en los pedidos, demoras en la entrega y confusión en la comunicación entre el cliente, el personal que recibe el pedido y la cocina. Estos problemas se deben principalmente a la falta de un sistema centralizado para la gestión de pedidos, lo que genera fricción en el flujo de información y afecta negativamente la experiencia del cliente. Adicionalmente, la empresa no cuenta con un sistema o mecanismo que permitan a los clientes realizar pedidos programados, ya sea para recoger en una hora específica o para encargar productos en una fecha determinada, lo que podría potencialmente aumentar sus ventas no presenciales.
 
 #### Solución
-Como solución a las problemáticas identificadas, se propone el desarrollo de una plataforma e-commerce para Empanadas Express El Retiro, la cual permita centralizar y automatizar los procesos de venta, mejorar la experiencia del cliente y fortalecer la presencia digital de la marca.
+Como solución a las problemáticas identificadas, se propone el desarrollo de una plataforma e-commerce para Empanadas Caucanas Express El Retiro, la cual permita centralizar y automatizar los procesos de venta, mejorar la experiencia del cliente y fortalecer la presencia digital de la marca.
 
 La plataforma funcionará como un canal digital unificado donde los clientes podrán visualizar el catálogo de productos, conocer sus descripciones, precios y disponibilidad, y realizar pedidos de manera rápida y sencilla, reduciendo la fricción existente en el proceso actual basado en WhatsApp. 
 
@@ -20,7 +20,7 @@ El sistema permitirá gestionar pedidos a domicilio, así como pedidos programad
 * Información de ubicación y contacto.
 * Enlaces directos a redes sociales como Instagram, permitiendo que los clientes puedan estar enterados de los movimientos de la marca en otros canales
 
-Con la implementación de este e-commerce, Empanadas Express El Retiro podrá potencialmente incrementar sus ventas a domicilio, mejorar la comunicación con sus clientes, reducir errores operativos en los pedidos a domicilios y mejorar su presencia digital como marca. 
+Con la implementación de este e-commerce, Empanadas Caucanas Express El Retiro podrá potencialmente incrementar sus ventas a domicilio, mejorar la comunicación con sus clientes, reducir errores operativos en los pedidos a domicilios y mejorar su presencia digital como marca. 
 
 ## 1.2 Personas y roles del proyecto
 
@@ -36,7 +36,7 @@ Con la implementación de este e-commerce, Empanadas Express El Retiro podrá po
 
 #### Usuarios:
 
-**Usuarios finales (clientes):** Personas que desean comprar productos de Empanadas Express de manera rápida y sencilla desde su teléfono móvil o computador. Estos usuarios utilizan el sistema para consultar el catálogo de productos, realizar pedidos a domicilio o programar pedidos para recoger en la sede ubicada en El Retiro, Antioquia.
+**Usuarios finales (clientes):** Personas que desean comprar productos de Empanadas Caucanas Express de manera rápida y sencilla desde su teléfono móvil o computador. Estos usuarios utilizan el sistema para consultar el catálogo de productos, realizar pedidos a domicilio o programar pedidos para recoger en la sede ubicada en El Retiro, Antioquia.
 
 **Usuarios administrativos:** La propietaria del negocio y el personal autorizado, quienes interactúan con el sistema para la gestión operativa. Sus funciones incluyen la administración de pedidos, actualización del estado de las compras, comunicación con los clientes y el control básico de la información del sistema.
 
@@ -111,7 +111,7 @@ Con la implementación de este e-commerce, Empanadas Express El Retiro podrá po
 * **Pedido a domicilio:** Tipo de pedido en el cual los productos son entregados en la dirección indicada por el cliente.
 * **Pedido para recoger:** Tipo de pedido que el cliente realiza para su recogida en el punto físico de venta a una hora específica.
 * **Pedido programado:** Tipo de pedido que el cliente realiza para una fecha futura (días o semanas).
-* **Catálogo de productos:** Listado digital de los productos ofrecidos por Empanadas Express.
+* **Catálogo de productos:** Listado digital de los productos ofrecidos por Empanadas Caucanas Express.
 * **Usuario final (cliente):** Persona que accede al sistema para consultar productos y realizar pedidos.
 * **Usuario administrativo:** Usuario autorizado encargado de gestionar el funcionamiento operativo del sistema, incluyendo pedidos, productos y comunicación con clientes.
 * **Usuario de supervisión o toma de decisiones:** Usuario que consulta la información del sistema tales como la cantidad de pedidos y ventas con el objetivo de analizar el desarrollo del negocio y poder tomar decisiones de mejora de cara al mismo.
@@ -127,7 +127,7 @@ Con la implementación de este e-commerce, Empanadas Express El Retiro podrá po
 
 #### [Evidencias](https://drive.google.com/drive/u/2/folders/1-W8nISIKJ0xcuRqLgkJvqHOKJJPmbLYF)
 
-Para la elicitación de requerimientos funcionales se utilizaron entrevistas con el Product Owner, observación del proceso actual de ventas y análisis de sistemas similares (análisis de la competencia). Las actividades se realizaron durante la fase de planeación del proyecto y establecimiento resultados esperados con el product owner, con la participación de la administradora de Empanadas Express (product owner) y el equipo de desarrollo (Nicolás, Maria Clara, Alejandro). Como resultado, se identificaron los principales requerimientos del sistema, presentes en este backlog.
+Para la elicitación de requerimientos funcionales se utilizaron entrevistas con el Product Owner, observación del proceso actual de ventas y análisis de sistemas similares (análisis de la competencia). Las actividades se realizaron durante la fase de planeación del proyecto y establecimiento resultados esperados con el product owner, con la participación de la administradora de Empanadas Caucanas Express (product owner) y el equipo de desarrollo (Nicolás, Maria Clara, Alejandro). Como resultado, se identificaron los principales requerimientos del sistema, presentes en este backlog.
 
 * RF-01: El sistema debe permitir al cliente visualizar el catálogo de productos.
 * RF-02: El sistema debe permitir al cliente realizar pedidos a domicilio.
@@ -159,7 +159,7 @@ Para la elicitación de requerimientos funcionales se utilizaron entrevistas con
 | **UX**                                                        | Interfaz sencilla pero limitada en interacción y compras online.                                                                                                        | Experiencia de usuario muy completa, intuitiva, clara y orientada a pedidos online.                                                                                                                  | Experiencia simple y funcional. Pero con tiempos de carga en ocasiones lentos.                                     |
 | **Tecnologías**                                               | Sitio web meramente informativo con enlaces externos a canales de comunicación y demás servicios.                                                                       | Plataforma web y móvil integrada con sistemas de pago y servicios de mapas para identificar puntos físicos.                                                                                          | Plataforma web con sistema básico de pedidos en línea y de mostrar información promocional o sobre la marca.       |
 | **Modelo de negocios**                                        | Venta de productos físicos en tienda y apoyo en plataformas externas de domicilios como Didi Food o Rappi.                                                              | Venta de productos físicos en tienda y venta directa online con canal digital propio y sistema de domicilios propios.                                                                                | Venta de productos físicos en tienda y venta  directa de productos con pedidos en línea.                           |
-| **Factor diferencial con la solución para Empanadas Express** | La solución propuesta permite realizar pedidos directamente sin redirecciones externas a plataformas como Rappi o Didi Food.                                            | La solución propuesta está diseñada para un negocio local, con menor complejidad, pero adaptando las funcionalidades esenciales a el contexto de Empanadas Express.                                  | La solución propuesta incorpora pedidos programados por hora o fecha, funcionalidad con la que no cuenta Mr. Bono. |
+| **Factor diferencial con la solución para Empanadas Caucanas Express** | La solución propuesta permite realizar pedidos directamente sin redirecciones externas a plataformas como Rappi o Didi Food.                                            | La solución propuesta está diseñada para un negocio local, con menor complejidad, pero adaptando las funcionalidades esenciales a el contexto de Empanadas Caucanas Express.                                  | La solución propuesta incorpora pedidos programados por hora o fecha, funcionalidad con la que no cuenta Mr. Bono. |
 
 # Sección 3: User story mapping y backlog del producto
 
