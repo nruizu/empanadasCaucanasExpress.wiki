@@ -27,7 +27,7 @@ Los siguientes requisitos basados en las historias de usuario son los que se tra
 
 
 ## Reflexiones
-Durante la sesión se discutió que algunas historias de usuario no estaban definidas claramente, sobre todo aquellas que tenían algo que ver con el tema de la gestión de los datos, pues desconocemos los sistemas de información de la empresa (Empanadas Express). Sin embargo, vimos que la mayoría de las HUs van alineadas con lo que el product owner nos expresó sobre funcionalidades de la página. 
+Durante la sesión se discutió que algunas historias de usuario no estaban definidas claramente, sobre todo aquellas que tenían algo que ver con el tema de la gestión de los datos, pues desconocemos los sistemas de información de la empresa (Empanadas Caucanas Express). Sin embargo, vimos que la mayoría de las HUs van alineadas con lo que el product owner nos expresó sobre funcionalidades de la página. 
 
 ## Acciones a Tomar
 - Revisar las historias de usuario 8 y 10 para aclarar el manejo de la información del sistema (Bases de datos) y aclarar con el product owner qué tipo de datos quieren que se manejen al interior del sistema.
