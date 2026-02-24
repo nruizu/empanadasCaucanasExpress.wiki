@@ -1,8 +1,9 @@
-# Wiki Proyecto integrador 2
+# Empanadas Caucanas Express
 
 # Deliverables
  
 1. [Sprint 0: Definición del proyecto ](Sprint_0)
+2. [Sprint 1: Caso de negocio & Desarrollo MVP ](Sprint_1)
  
 # Reports
  
@@ -12,7 +13,7 @@
  
 ## 2. Retrospective
  
-   1. 
+   1. [Retrospectiva 1 - Sprint0](Retrospective_1)
    2. 
    3. 
    4. 
