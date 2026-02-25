@@ -11,7 +11,7 @@
  
    1. 
 
-## 2. Activities
+## 2. Actividades
 
    1. [Story Mapping: E-Commerce Empanadas Caucanas Express](UserStoryMapping)
    2. [Sesión de Poker Planning - Sprint #1](Pokerplanning_Sprint‐1)
