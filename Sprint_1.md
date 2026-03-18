@@ -30,7 +30,24 @@ En el problema abordado en el negocio de empanadas caucanas express se identific
 |-------------------------------------|------------------------------------------|----------------------------------|
 | Usuarios que realizan pedidos a domicilio o para recoger, consultan el menú, hacen seguimiento de sus pedidos y acceden a información del restaurante. Buscan comodidad, inmediatez y claridad en la información. | Administradora del restaurante que centraliza la gestión de pedidos, catálogo, horarios, asignación de repartidores y reportes en una sola plataforma. Su necesidad principal es eficiencia y control operativo. | Personal de entrega que consulta los pedidos asignados y confirma las entregas realizadas a través del sistema, facilitando el seguimiento en tiempo real por parte de la administradora y el cliente. | 
 
+Además se identifica un segmento que corresponde a las personas que aún no conocen el restaurante, los cuales pueden llegar al sistema a través de búsquedas o referencias y encontrar allí la información de contacto, redes sociales y el menú completo antes de realizar su primer pedido. Éste segmento se encuentra contemplado en el de Clientes Finales pero a pesar de esto es pertinente hacer la aclaración aunque se esté implícito. 
+
 ## 2.3 Clientes Objetivo
+
+### Cliente con pedido a domicilio inmediato
+Persona que desea realizar un pedido para entrega en su domicilio en el menor tiempo posible. Necesita visualizar el catálogo del restaurante, registrar su pedido, recibir confirmación y hacer seguimiento de su estado en tiempo real. Valora la rapidez, la claridad en la información y la posibilidad de ver su dirección de entrega reflejada correctamente en el sistema. La comodidad y la comunicación durante el proceso son factores clave para este perfil.
+
+### Cliente con pedido programado
+Persona que planifica sus comidas con anticipación y desea realizar pedidos para una fecha u hora futura, ya sea para entrega a domicilio o para recoger en el establecimiento. Este perfil valora poder organizar su tiempo sin depender de llamadas o mensajes, y se beneficia de tener un historial de sus pedidos anteriores para facilitar futuras compras. Es probable que use el sistema de forma recurrente, por lo que le resulta útil registrarse con sus datos para no tener que ingresarlos cada vez.
+
+### Persona que consulta el menú o busca información
+Usuario que aún no ha realizado un pedido y accede al sistema para explorar el catálogo de productos o conocer la información de contacto y redes sociales del negocio. Puede tratarse de alguien que llegó por recomendación o búsqueda propia. Este segmento representa una oportunidad de conversión hacia clientes recurrentes, por lo que es importante que la presentación del menú y la información del restaurante sean claras, atractivas y estén actualizadas.
+
+### Administradora del restaurante
+Usuaria interna responsable de la operación diaria del negocio. Su principal necesidad es contar con un lugar centralizado desde el cual pueda gestionar el catálogo de productos, visualizar y actualizar el estado de los pedidos, comunicarse con los clientes, asignar pedidos a los repartidores disponibles, administrar los horarios de atención y consultar reportes e históricos de ventas. El sistema le permite reducir los errores propios de los canales informales y tener una visión clara del estado del negocio en todo momento.
+
+### Repartidor
+Personal de entrega que interactúa con el sistema para consultar los pedidos que le han sido asignados y confirmar la entrega una vez completada. Este perfil requiere una interfaz clara y funcional que le permita acceder rápidamente a la información relevante del pedido, sin necesidad de gestionar aspectos administrativos. Su participación en el sistema contribuye al seguimiento del estado de los pedidos tanto para la administradora como para el cliente.
 
 # Sección 3: Producto o Servicio
 
