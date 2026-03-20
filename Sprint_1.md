@@ -4,6 +4,17 @@
 
 ## 1.2 Misión y Visión
 
+**Misión:** 
+
+Desarrollar y mantener una plataforma web que elimine las ineficiencias operativas de Empanadas Caucanas Express mediante la automatización de pedidos, la centralización de información y la digitalización de procesos, reduciendo errores, mejorando tiempos de respuesta y proporcionando trazabilidad completa de las operaciones.
+
+**Visión:** 
+
+Convertir nuestra plataforma en un sistema robusto, escalable y replicable que sirva como modelo de transformación digital para restaurantes locales, facilitando su crecimiento mediante herramientas tecnológicas profesionales adaptadas a sus necesidades específicas y recursos limitados.
+
+---
+
+
 # Sección 2: Análisis del Mercado
 
 ## 2.1 Investigación de Mercado
