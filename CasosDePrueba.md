@@ -1,2 +1,22 @@
 | **Historia de Usuario Asociada** | **Nombre Caso de Prueba** | **Resultado Esperado** | **Resultado Obtenido** |
 |----------------------------------|---------------------------|-------------------------|-----------------------|
+| HU: Agregar productos a un carrito | Agregar producto al carrito | HTTP 200, producto aparece en lista con cantidad correcta | HTTP 200, producto aparece en lista con cantidad correcta |
+| HU: Agregar productos a un carrito | Agregar múltiples productos distintos | HTTP 200, ambos productos en lista, total_items = 3 | HTTP 200, ambos productos en lista, total_items = 3 |
+| HU: Agregar productos al carrito | Agregar mismo producto acumula cantidad | HTTP 200, cantidad acumulada (2+3=5) | HTTP 200, cantidad acumulada (2+3=5) |
+| HU: Agregar productos al carrito | Agregar producto sin autenticación | HTTP 401 | HTTP 401 |
+| HU: Agregar productos al carrito | Agregar producto sin product_id | HTTP 400, "product_id is required" | HTTP 400, "product_id is required" |
+| HU: Agregar productos al carrito | Agregar producto con cantidad negativa | HTTP 400, "quantity must be a positive integer" | HTTP 400, "quantity must be a positive integer" |
+| HU: Agregar productos al carrito | El carrito muestra nombre, cantidad y precio | HTTP 200, campos name/price en product{} y quantity en raíz | HTTP 200, campos name/price en product{} y quantity en raíz |
+| HU: Agregar productos al carrito | Actualizar cantidad de un producto | HTTP 200, nueva cantidad reflejada en respuesta | HTTP 200, nueva cantidad reflejada en respuesta |
+| HU: Agregar productos al carrito | Actualizar cantidad sin autenticación | HTTP 401 | HTTP 401 |
+| HU: Agregar productos al carrito | Eliminar producto del carrito | HTTP 200, producto ausente en lista | HTTP 200, producto ausente en lista |
+| HU: Agregar productos al carrito | Eliminar producto inexistente | HTTP 404 | HTTP 404 |
+| HU: Agregar productos al carrito | my_cart crea carrito si no existe | HTTP 200, carrito creado en BD | HTTP 200, carrito creado en BD |
+| HU: Agregar productos al carrito | my_cart retorna carrito existente con productos | HTTP 200, mismo id y productos | HTTP 200, mismo id y productos |
+| HU: Agregar productos al carrito | Carrito aislado por usuario | Solo se retorna el carrito del usuario autenticado | Solo se retorna el carrito del usuario autenticado |
+| HU: Agregar productos al carrito | my_cart requiere autenticación | HTTP 401 | HTTP 401 |
+| HU: Agregar productos al carrito | CartProduct se elimina en cascada con el carrito | CartProduct no existe en BD tras borrar Cart | CartProduct no existe en BD tras borrar Cart |
+| HU: Agregar productos al carrito | Cantidad por defecto es 1 | CartProduct.quantity = 1 al crearse sin especificar | CartProduct.quantity = 1 al crearse sin especificar |
+| HU: Visualizar el valor total del pedido | Total precio correcto (precio × cantidad) | HTTP 200, total_price = 80.00 | HTTP 200, total_price = 80.00 |
+| HU: Visualizar el valor total del pedido | Total de unidades en carrito | HTTP 200, total_items = 3 | HTTP 200, total_items = 3 |
+| HU: Visualizar el valor total del pedido | Limpiar carrito reinicia total | HTTP 200, products=[], total_items=0 | HTTP 200, products=[], total_items=0 
