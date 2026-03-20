@@ -1,0 +1,2 @@
+| **Historia de Usuario Asociada** | **Nombre Caso de Prueba** | **Resultado Esperado** | **Resultado Obtenido** |
+|----------------------------------|---------------------------|-------------------------|-----------------------|
