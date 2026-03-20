@@ -5,17 +5,15 @@
 **Acuerdos con el cliente**
 [Acuerdos_con_el_Cliente_ECE.pdf](https://github.com/user-attachments/files/26139835/Acuerdos_con_el_Cliente_ECE.pdf)
 
-
 ## 1.2 Descripción del Negocio
+Empanadas Caucanas Express sede El Retiro es un negocio dedicado a la venta de productos de comida tradicional, ubicado en el municipio de El Retiro, Antioquia. Con una tradición que se remonta a 1972, el establecimiento se ha consolidado como referente local del autentico sabor de la Empanada Caucana. Actualmente, sus operaciones se centran principalmente en ventas presenciales, que representan aproximadamente el 90% de los ingresos totales. Los pedidos a domicilio se gestionan de manera manual a través de WhatsApp, un método que, si bien es funcional, presenta limitaciones significativas en términos de eficiencia operativa, trazabilidad de pedidos y experiencia del cliente. Esta situación ha motivado el desarrollo de una solución tecnológica que permita digitalizar y optimizar los procesos de venta, mejorar la comunicación con los clientes y fortalecer la presencia digital de la marca.
 
 ## 1.3 Misión y Visión
 
 **Misión:** 
-
 Desarrollar y mantener una plataforma web que elimine las ineficiencias operativas de Empanadas Caucanas Express mediante la automatización de pedidos, la centralización de información y la digitalización de procesos, reduciendo errores, mejorando tiempos de respuesta y proporcionando trazabilidad completa de las operaciones.
 
 **Visión:** 
-
 Convertir nuestra plataforma en un sistema robusto, escalable y replicable que sirva como modelo de transformación digital para restaurantes locales, facilitando su crecimiento mediante herramientas tecnológicas profesionales adaptadas a sus necesidades específicas y recursos limitados.
 
 ---
