@@ -1,8 +1,14 @@
 # Sección 1: Descripción del Negocio
 
-## 1.1 Descripción del Negocio
+## 1.1 Correcciones Sprint 0 
 
-## 1.2 Misión y Visión
+**Acuerdos con el cliente**
+[Acuerdos_con_el_Cliente_ECE.pdf](https://github.com/user-attachments/files/26139835/Acuerdos_con_el_Cliente_ECE.pdf)
+
+
+## 1.2 Descripción del Negocio
+
+## 1.3 Misión y Visión
 
 **Misión:** 
 
