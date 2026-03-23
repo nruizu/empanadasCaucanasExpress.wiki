@@ -43,3 +43,11 @@
 | HU22: Registrarse e Iniciar Sesión en la página | Email duplicado es permitido | HTTP 201, el email no es campo único | HTTP 201, el email no es campo único |
 | HU22: Registrarse e Iniciar Sesión en la página | Contraseña muy corta es rechazada | HTTP 400, campo "password" en respuesta | HTTP 400, campo "password" en respuesta |
 | HU22: Registrarse e Iniciar Sesión en la página | Token creado y válido tras registro | Token existe en BD asociado al nuevo usuario | Token existe en BD asociado al nuevo usuario |
+| HU4: Programar pedido para recoger en sede | Crear pedido pickup válido | HTTP 201, pedido se guarda con fecha y hora correctas, delivery_method="pickup" | ✅ OK - Pedido creado correctamente con fecha y hora válidas |
+| HU4: Programar pedido para recoger en sede | Rechazar horario fuera de rango (8AM-8PM) | ValidationError, pedido no se crea | ✅ OK - ValidationError lanzado correctamente para horario 10 PM |
+| HU4: Programar pedido para recoger en sede | Requerir fecha y hora para pickup | ValidationError al hacer full_clean() sin fecha ni hora | ✅ OK - ValidationError lanzado cuando faltan fecha y hora |
+| HU4: Programar pedido para recoger en sede | Registrar modalidad como pickup | Pedido guardado con delivery_method="pickup" | ✅ OK - Modalidad "pickup" registrada correctamente |
+| HU5: Programar pedido para fecha futura | Crear pedido con fecha futura | HTTP 201, pedido se guarda con scheduled_date futura, delivery_method="scheduled" | ✅ OK - Pedido creado correctamente con fecha futura |
+| HU5: Programar pedido para fecha futura | Rechazar fecha pasada | ValidationError, pedido no se crea | ✅ OK - ValidationError lanzado correctamente para fecha pasada |
+| HU5: Programar pedido para fecha futura | Aceptar fecha de hoy como válida | full_clean() pasa sin errores, pedido se guarda correctamente | ✅ OK - Fecha de hoy aceptada sin errores |
+| HU5: Programar pedido para fecha futura | Registrar pedido como scheduled | Pedido guardado con delivery_method="scheduled" | ✅ OK - Modalidad "scheduled" registrada correctamente |
