@@ -36,4 +36,10 @@
 | HU22: Registrarse e Iniciar Sesión en la página | /me/ requiere autenticación | HTTP 401 | HTTP 401 |
 | HU22: Registrarse e Iniciar Sesión en la página | Registro exitoso retorna token y datos del usuario | HTTP 201, token/user_id/username/is_staff presentes | HTTP 201, token/user_id/username/is_staff presentes |
 | HU22: Registrarse e Iniciar Sesión en la página | Registro crea el usuario en la BD |  Usuario existe en BD con email correcto | Usuario existe en BD con email correcto |
-| HU22: Registrarse e Iniciar Sesión en la página | Registro sin email es permitido
+| HU22: Registrarse e Iniciar Sesión en la página | Registro sin email es permitido | HTTP 201, user.email = "" | HTTP 201, user.email = "" |
+| HU22: Registrarse e Iniciar Sesión en la página | Registro sin username | HTTP 400 | HTTP 400 |
+| HU22: Registrarse e Iniciar Sesión en la página | Registro sin contraseña | HTTP 400 | HTTP 400 |
+| HU22: Registrarse e Iniciar Sesión en la página | Username duplicado es rechazado | HTTP 400 | HTTP 400 |
+| HU22: Registrarse e Iniciar Sesión en la página | Email duplicado es permitido | HTTP 201, el email no es campo único | HTTP 201, el email no es campo único |
+| HU22: Registrarse e Iniciar Sesión en la página | Contraseña muy corta es rechazada | HTTP 400, campo "password" en respuesta | HTTP 400, campo "password" en respuesta |
+| HU22: Registrarse e Iniciar Sesión en la página | Token creado y válido tras registro | Token existe en BD asociado al nuevo usuario | Token existe en BD asociado al nuevo usuario |
