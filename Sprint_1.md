@@ -153,8 +153,6 @@ Esta estrategia de tomo con el objetivo de:
 4. Se prueba todo en develop
 5. Si todo está OK → merge a main
 
-# Documentación pipeline de integración continua
-
 # Herramientas usadas para el análisis de seguridad y vulnerabilidades de la página
 
 Se utilizó **Bandit**, una herramienta de **análisis estático de seguridad (SAST)** para Python, la cual permite detectar vulnerabilidades comunes directamente en el código fuente antes de su ejecución. 
