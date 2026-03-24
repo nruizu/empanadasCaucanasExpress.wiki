@@ -118,8 +118,54 @@ Otorga al administrador control total y en tiempo real sobre el catálogo, garan
 
 # Calidad de Software
 
-## Estándares de nombramiento
+## Estándares de Nombramiento
 
+El proyecto sigue el estándar **PEP 8 (Python Enhancement Proposal 8)**, que es la guía oficial de estilo para código Python. Este estándar garantiza que el código sea legible, consistente y mantenible a lo largo del proyecto y entre diferentes desarrolladores.
+
+### Convenciones aplicadas:
+
+**Variables y funciones:** `snake_case`
+- Nombres descriptivos en minúsculas con palabras separadas por guiones bajos
+- Ejemplos: `cart_product`, `quantity`, `related_name`, `on_delete`
+
+**Clases:** `PascalCase`
+- Primera letra de cada palabra en mayúscula, sin separadores
+- Ejemplos: `CartProduct`, `Cart`, `Product`, `User`
+
+**Constantes:** `UPPER_SNAKE_CASE`
+- Todo en mayúsculas con palabras separadas por guiones bajos
+- Ejemplos: `CASCADE`, `MAX_LENGTH`, `DEFAULT_TIMEOUT`
+
+**Módulos y paquetes:** `snake_case`
+- Nombres cortos, descriptivos, en minúsculas
+- Ejemplos: `models.py`, `views.py`, `serializers.py`, `cart/`, `catalog/`
+
+**Métodos privados:** Prefijo con guion bajo `_nombre_metodo`
+- Ejemplo: `_calculate_total()`, `_validate_stock()`
+
+**Métodos mágicos de Python:** Doble guion bajo `__nombre__`
+- Ejemplo: `__str__()`, `__init__()`, `__repr__()`
+
+### Justificación:
+
+PEP 8 es el estándar oficial de Python adoptado por la comunidad global de desarrolladores. Su uso garantiza:
+- **Legibilidad:** Código fácil de entender para cualquier desarrollador Python
+- **Consistencia:** Estilo uniforme en todo el proyecto
+- **Mantenibilidad:** Facilita la colaboración y el mantenimiento a largo plazo
+- **Integración:** Compatible con herramientas de análisis estático como `flake8` y `black`
+
+### Verificación automática:
+
+El cumplimiento de estos estándares es verificado automáticamente mediante:
+- **flake8:** Detecta violaciones de PEP 8 en el código
+- **black:** Formatea automáticamente el código según el estándar
+
+Ambas herramientas están integradas en el pipeline de CI/CD, bloqueando merges que no cumplan con los estándares definidos.
+
+### Referencias:
+- [PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/)
+- [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
+- [The Hitchhiker's Guide to Python - Code Style](https://docs.python-guide.org/writing/style/)
 ## Análisis estático de código
 
 La herramienta utilizada para el análisis estático de código es: **flake8**. Esta se utiliza para detectar errores potenciales, código no utilizado y violaciones de las convenciones *PEP8*, estándar que comprende específicamente convenciones de escritura para que el código sea: Legible, consistente y mantenible. Su integración en el pipeline de CI permite identificar problemas antes de la integración del código, mejorando la mantenibilidad y calidad general del software.
