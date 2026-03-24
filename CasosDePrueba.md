@@ -65,6 +65,6 @@
 | HU10: Gestionar catálogo de productos | Validar persistencia de la edición en base de datos | Los cambios persisten en BD (nombre, precio, estado, destacado). | Cambios persistidos correctamente en BD. |
 | HU10: Gestionar catálogo de productos | Validar que cambios de estado se reflejan en el catálogo público | El producto inactivo no aparece en /api/products/ para clientes. | Producto inactivo no aparece en catálogo. |
 | HU10: Gestionar catálogo de productos | Validar que el administrador puede eliminar productos | HTTP 204. Producto eliminado correctamente. | HTTP 204. Cumple. |
-| HU10: Gestionar catálogo de productos | Validar eliminación definitiva del producto | El producto no existe en BD. | Producto eliminado de BD correctamente. |
+| HU10: Gestionar catálogo de productos | Validar eliminación definitiva del producto | El producto se elimina completamente de la BD y no existe. | El producto no existe en BD. Cumple. |
 | HU10: Gestionar catálogo de productos | Validar restricción para usuarios autenticados sin rol admin | HTTP 403. Usuario cliente no puede crear productos. | HTTP 403. Cumple. |
 | HU10: Gestionar catálogo de productos | Validar restricción para usuarios no autenticados | HTTP 401 o 403. Usuario anónimo no puede crear productos. | HTTP 401 o 403. Cumple. |
