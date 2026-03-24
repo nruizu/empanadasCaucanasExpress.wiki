@@ -50,4 +50,21 @@
 | HU5: Programar pedido para fecha futura | Crear pedido con fecha futura | HTTP 201, pedido se guarda con scheduled_date futura, delivery_method="scheduled" | ✅ OK - Pedido creado correctamente con fecha futura |
 | HU5: Programar pedido para fecha futura | Rechazar fecha pasada | ValidationError, pedido no se crea | ✅ OK - ValidationError lanzado correctamente para fecha pasada |
 | HU5: Programar pedido para fecha futura | Aceptar fecha de hoy como válida | full_clean() pasa sin errores, pedido se guarda correctamente | ✅ OK - Fecha de hoy aceptada sin errores |
-| HU5: Programar pedido para fecha futura | Registrar pedido como scheduled | Pedido guardado con delivery_method="scheduled" | ✅ OK - Modalidad "scheduled" registrada correctamente |
+| HU1: Visualizar catálogo de productos | Verificar categorías activas disponibles | HTTP 200. Incluye categorías activas (entradas, para-llevar) y excluye inactiva. | HTTP 200. Cumple. |
+| HU1: Visualizar catálogo de productos | Verificar listado general de productos activos | HTTP 200. Lista paginada en results con productos activos y excluye inactivos/no visibles. | HTTP 200. Cumple. |
+| HU1: Visualizar catálogo de productos | Verificar endpoint de productos destacados | HTTP 200. Devuelve únicamente los productos destacados activos. | HTTP 200. Cumple. |
+| HU1: Visualizar catálogo de productos | Verificar productos por categoría activa | HTTP 200. Devuelve solo productos de la categoría activa solicitada. | HTTP 200. Cumple. |
+| HU1: Visualizar catálogo de productos | Verificar 404 en categoría inactiva | HTTP 404 al consultar productos de categoría inactiva. | HTTP 404. Cumple. |
+| HU1: Visualizar catálogo de productos | Verificar filtro por categoría | HTTP 200. Filtra correctamente por category. | HTTP 200. Cumple. |
+| HU1: Visualizar catálogo de productos | Verificar filtro por rango de precios | HTTP 200. Filtra correctamente con min_price y max_price. | HTTP 200. Cumple. |
+| HU1: Visualizar catálogo de productos | Verificar búsqueda por texto | HTTP 200. Retorna productos que coinciden con el texto buscado. | HTTP 200. Cumple. |
+| HU1: Visualizar catálogo de productos | Verificar ordenamiento por precio descendente | HTTP 200. Ordena por precio descendente correctamente. | HTTP 200. Cumple. |
+| HU10: Gestionar catálogo de productos | Validar que el administrador puede crear productos | HTTP 201. Se crea el producto con datos correctos (nombre, slug, categoría). | HTTP 201. Cumple. |
+| HU10: Gestionar catálogo de productos | Validar que el producto creado aparece en el catálogo público | HTTP 200. El nuevo producto se refleja en /api/products/. | HTTP 200. Cumple. |
+| HU10: Gestionar catálogo de productos | Validar que el administrador puede editar productos | HTTP 200. Se actualiza correctamente con PATCH. | HTTP 200. Cumple. |
+| HU10: Gestionar catálogo de productos | Validar persistencia de la edición en base de datos | Los cambios persisten en BD (nombre, precio, estado, destacado). | Cambios persistidos correctamente en BD. |
+| HU10: Gestionar catálogo de productos | Validar que cambios de estado se reflejan en el catálogo público | El producto inactivo no aparece en /api/products/ para clientes. | Producto inactivo no aparece en catálogo. |
+| HU10: Gestionar catálogo de productos | Validar que el administrador puede eliminar productos | HTTP 204. Producto eliminado correctamente. | HTTP 204. Cumple. |
+| HU10: Gestionar catálogo de productos | Validar eliminación definitiva del producto | El producto no existe en BD. | Producto eliminado de BD correctamente. |
+| HU10: Gestionar catálogo de productos | Validar restricción para usuarios autenticados sin rol admin | HTTP 403. Usuario cliente no puede crear productos. | HTTP 403. Cumple. |
+| HU10: Gestionar catálogo de productos | Validar restricción para usuarios no autenticados | HTTP 401 o 403. Usuario anónimo no puede crear productos. | HTTP 401 o 403. Cumple. |
