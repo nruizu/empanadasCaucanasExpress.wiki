@@ -114,6 +114,7 @@ Otorga al administrador control total y en tiempo real sobre el catálogo, garan
 
 
 # Diseño de casos de Pruebas Funcionales
+[Casos de pruebas](CasosDePrueba)
 
 # Calidad de Software
 
