@@ -23,6 +23,7 @@ Los siguientes requisitos basados en las historias de usuario son los que se tra
 |HU 17: Consultar reportes de pedidos | 3                           | 5                         | Nos surge la misma duda que en la HU #8, y es qué motor y qué tipo de bases de datos vamos a usar a lo largo del proyecto, y la integración misma dentro del sistema E-Commerce |
 |HU 18: Visualizar historial de ventas | 3                           | 5                         | Nos surge la misma duda que en la HU #8, y es qué motor y qué tipo de bases de datos vamos a usar a lo largo del proyecto, y la integración misma dentro del sistema E-Commerce |
 |HU 19: Integración con servicio de mapas | 3                           | 5                         | Nos surge la misma duda que en la HU #8, y es qué motor y qué tipo de bases de datos vamos a usar a lo largo del proyecto, y la integración misma dentro del sistema E-Commerce |
+|HU 23: Integración manual de marca front | 3                           | 5                         | Nos surge la misma duda que en la HU #8, y es qué motor y qué tipo de bases de datos vamos a usar a lo largo del proyecto, y la integración misma dentro del sistema E-Commerce |
 
 
 
