@@ -82,6 +82,8 @@ Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba 
 
 ## Funcionalidades Sprint-02
 
+Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba Sprint-02](CasosDePrueba2).
+
 | Funcionalidad (FR) | Tipo de Prueba | Justificación |
 |-------------------|----------------|---------------|
 | FR1               |                |               |
