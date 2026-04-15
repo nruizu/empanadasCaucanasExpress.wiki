@@ -1,5 +1,6 @@
 # Estimación de Esfuerzos
-1. [Sprint-01](Pokerplanning_Sprint-1)
+1. [Sprint-01](https://github.com/nruizu/empanadasCaucanasExpress/wiki/Pokerplanning_Sprint%E2%80%901)
+2. [Sprint-02]()
 
 # Actividades
 1. [User Story Mapping](UserStoryMapping)
