@@ -68,4 +68,28 @@ Son costos asociados a la cantidad de productos o clientes.
 
 ## Funcionalidades Sprint-01
 
+Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba Sprint-01](CasosDePrueba).
 
+| Funcionalidad (FR) | Tipo de Prueba | Justificación |
+|-------------------|----------------|---------------|
+| FR1               |                |               |
+| FR2               |                |               |
+| FR3               |                |               |
+| FR4               |                |               |
+| FR5               |                |               |
+| FR6               |                |               |
+| FR7               |                |               |
+
+## Funcionalidades Sprint-02
+
+| Funcionalidad (FR) | Tipo de Prueba | Justificación |
+|-------------------|----------------|---------------|
+| FR1               |                |               |
+| FR2               |                |               |
+| FR3               |                |               |
+| FR4               |                |               |
+| FR5               |                |               |
+| FR6               |                |               |
+| FR7               |                |               |
+| FR8               |                |               |
+| FR9               |                |               |
