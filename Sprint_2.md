@@ -1,11 +1,5 @@
 # Sección 1: Segunda versión del caso de negocio
 
-# 1. Finanzas - Empanadas Caucanas Express
-
-Fecha de elaboracion: 2026-04-18
-Equipo: 3 desarrolladores fullstack
-Moneda de referencia: COP (pesos colombianos)
-
 ## 1.1 Presupuesto Pre-Operacion
 
 Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta en marcha.
