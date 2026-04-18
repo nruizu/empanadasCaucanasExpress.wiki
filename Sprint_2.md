@@ -8,10 +8,10 @@ Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta
 |---|---:|---:|---:|---:|
 | PERSONAL (desarrollador fullstack) | mes-persona | 3.500.000 | 6 (3 dev x 2 meses) | 21.000.000 |
 | EQUIPOS (depreciacion/uso de equipos propios) | mes-persona | 250.000 | 6 | 1.500.000 |
-| LICENCIAS ACTIVOS DIGITALES (dominio, herramientas colaborativas, diseno) | paquete pre-lanzamiento | 180.000 | 1 | 180.000 |
-| TRANSPORTE (reuniones, validaciones de campo) | salida | 25.000 | 12 | 300.000 |
+| LICENCIAS ACTIVOS DIGITALES (dominio, herramientas colaborativas, diseño) | paquete pre-lanzamiento | 180.000 | 1 | 180.000 |
+| TRANSPORTE (reuniones, validaciones de campo) | salida | 25.000 | 6 | 150.000 |
 | REGISTRO DE PROPIEDAD INTELECTUAL (marca) | tramite | 1.300.000 | 1 | 1.300.000 |
-| PUBLICIDAD (campana de lanzamiento) | campana | 600.000 | 1 | 600.000 |
+| PUBLICIDAD (campaña de lanzamiento) | campaña | 600.000 | 1 | 600.000 |
 | **TOTAL** |  |  |  | **24.880.000** |
 
 ## 1.2 Presupuesto de la Operacion
