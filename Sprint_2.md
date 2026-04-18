@@ -1,12 +1,12 @@
 # Sección 1: Segunda versión del caso de negocio
 
-# 4. Finanzas - Empanadas Caucanas Express
+# 1. Finanzas - Empanadas Caucanas Express
 
 Fecha de elaboracion: 2026-04-18
 Equipo: 3 desarrolladores fullstack
 Moneda de referencia: COP (pesos colombianos)
 
-## 4.1 Presupuesto Pre-Operacion
+## 1.1 Presupuesto Pre-Operacion
 
 Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta en marcha.
 
@@ -20,9 +20,9 @@ Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta
 | PUBLICIDAD (campana de lanzamiento) | campana | 600.000 | 1 | 600.000 |
 | **TOTAL** |  |  |  | **24.880.000** |
 
-## 4.2 Presupuesto de la Operacion
+## 1.2 Presupuesto de la Operacion
 
-### 4.2.1 Costos Fijos (mensuales)
+### 1.2.1 Costos Fijos (mensuales)
 
 | Rubro | Valor mensual (COP) |
 |---|---:|
@@ -33,7 +33,7 @@ Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta
 | Servicios administrativos y conectividad | 120.000 |
 | **Total costos fijos/mes** | **3.100.000** |
 
-### 4.2.2 Costos Variables
+### 1.2.2 Costos Variables
 
 | Rubro | Valor por unidad o cliente |
 |---|---:|
@@ -42,7 +42,7 @@ Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta
 | SMS confirmacion via Twilio | ~220 COP por SMS |
 | Reparto a domicilio (si aplica) | segun distancia y operador |
 
-## 4.3 Twilio: limites de 500 o 1000 mensajes al mes
+## 1.3 Twilio: limites de 500 o 1000 mensajes al mes
 
 Se consideran dos escenarios para SMS de confirmacion:
 
@@ -51,7 +51,7 @@ Se consideran dos escenarios para SMS de confirmacion:
 
 Nota: el costo real depende del pais/destino, tipo de numero y tarifa vigente de Twilio. Se recomienda mantener tope mensual y alertas de consumo para no exceder el presupuesto.
 
-## 4.4 Pasarela de pago (pendiente de seleccion)
+## 1.4 Pasarela de pago (pendiente de seleccion)
 
 Actualmente no hay pasarela de pago integrada en el codigo. Se recomienda evaluar al menos 2 proveedores (por ejemplo Wompi, Mercado Pago, PayU o ePayco) con estos criterios:
 
@@ -61,7 +61,7 @@ Actualmente no hay pasarela de pago integrada en el codigo. Se recomienda evalua
 - Tiempos de abono y calidad de soporte.
 - Webhooks y conciliacion de pagos para reportes.
 
-## 4.5 Hallazgos tecnicos del proyecto (revision de codigo)
+## 1.5 Hallazgos tecnicos del proyecto (revision de codigo)
 
 Tecnologias/herramientas identificadas en el repositorio:
 
@@ -77,7 +77,7 @@ Sobre pagos y mensajeria:
 - No se detecto SDK o dependencia de pasarela de pago integrada aun.
 - No se detecto dependencia instalada de Twilio en requirements actuales; se considera integracion planificada para mensajes de confirmacion.
 
-## 4.6 Recomendaciones financieras rapidas
+## 1.6 Recomendaciones financieras rapidas
 
 - Definir presupuesto objetivo mensual maximo para operacion (ejemplo: 3,5M COP/mes).
 - Implementar control de gasto por SMS con topes y alertas.
