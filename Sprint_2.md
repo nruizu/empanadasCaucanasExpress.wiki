@@ -1,18 +1,18 @@
 # Sección 1: Segunda versión del caso de negocio
 
-## 1.1 Presupuesto Pre-Operacion
+## 1.1 Presupuesto Pre-Operación
 
-Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta en marcha.
+Supuesto para estimación de desarrollo inicial: 2 meses de construcción y puesta en marcha.
 
 | RUBROS | UNIDAD | COSTO UNITARIO (COP) | CANTIDAD | SUBTOTAL (COP) |
 |---|---:|---:|---:|---:|
 | PERSONAL (desarrollador fullstack) | mes-persona | 2.500.000 | 6 (3 dev x 2 meses) | 15.000.000 |
 | LICENCIAS ACTIVOS DIGITALES (dominio y pruebas en despliegue) | paquete pre-lanzamiento | 120.000 | 1 | 120.000 |
 | REGISTRO DE PROPIEDAD INTELECTUAL (marca) | tramite | 1.300.000 | 1 | 1.300.000 |
-| PUBLICIDAD (campana de lanzamiento) | campana | 600.000 | 1 | 600.000 |
+| PUBLICIDAD (campaña de lanzamiento) | campaña | 600.000 | 1 | 600.000 |
 | **TOTAL** |  |  |  | **17.020.000** |
 
-## 1.2 Presupuesto de la Operacion
+## 1.2 Presupuesto de la Operación
 
 ### 1.2.1 Costos Fijos (mensuales)
 
@@ -21,7 +21,7 @@ Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta
 | Hosting en Railway (frontend + backend + BD, plan base estimado) | 200.000 |
 | Soporte y mantenimiento evolutivo (bolsa de horas del equipo) | 1.200.000 |
 | Dominio y certificados (prorrateado mensual) | 10.000 |
-| Herramientas operativas (monitoreo/logs, diseno, colaboracion) | 70.000 |
+| Herramientas operativas (monitoreo/logs, diseño, colaboración) | 70.000 |
 | Servicios administrativos y conectividad | 120.000 |
 | **Total costos fijos/mes** | **1.600.000** |
 
@@ -30,18 +30,18 @@ Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta
 | Rubro | Valor por unidad o cliente |
 |---|---:|
 | Empaque y consumibles por pedido | 1.500 COP por pedido |
-| Comision pasarela de pago (estimada, por definir proveedor) | 3,5% + 900 COP por transaccion |
-| SMS confirmacion via Twilio | ~220 COP por SMS |
-| Reparto a domicilio (si aplica) | segun distancia y operador |
+| Comisión pasarela de pago (estimada, por definir proveedor) | 3,5% + 900 COP por transacción |
+| SMS confirmación vía Twilio | ~220 COP por SMS |
+| Reparto a domicilio (si aplica) | según distancia y operador |
 
 ## 1.3 Estimado mensual (500 SMS Twilio + 250 transacciones)
 
 Supuestos usados para el estimado:
 
-- 500 SMS de confirmacion al mes.
+- 500 SMS de confirmación al mes.
 - 250 transacciones/mes por pasarela.
-- Comision pasarela estimada: 3,5% + 900 COP por transaccion.
-- Ticket promedio estimado por transaccion: 35.000 COP.
+- Comisión pasarela estimada: 3,5% + 900 COP por transacción.
+- Ticket promedio estimado por transacción: 35.000 COP.
 
 Calculo de costos variables del escenario:
 
