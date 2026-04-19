@@ -20,10 +20,8 @@ Supuesto para estimación de desarrollo inicial: 2 meses de construcción y pues
 |---|---:|
 | Hosting en Railway (frontend + backend + BD, plan base estimado) | 200.000 |
 | Soporte y mantenimiento evolutivo (bolsa de horas del equipo) | 1.200.000 |
-| Dominio y certificados (prorrateado mensual) | 10.000 |
-| Herramientas operativas (monitoreo/logs, diseño, colaboración) | 70.000 |
-| Servicios administrativos y conectividad | 120.000 |
-| **Total costos fijos/mes** | **1.600.000** |
+| Dominio | 10.000 |
+| **Total costos fijos/mes** | **1.410.000** |
 
 ### 1.2.2 Costos Variables
 
@@ -52,42 +50,7 @@ Calculo de costos variables del escenario:
 
 Estimado mensual total (costos fijos + Twilio + pasarela):
 
-- 1.600.000 + 110.000 + 531.250 = 2.241.250 COP/mes.
-
-## 1.1 Finanzas
-
-### Presupuesto Pre-Operación
-| RUBROS                             | UNIDAD | COSTO UNITARIO | CANTIDAD | SUBTOTAL |
-|-----------------------------------|--------|----------------|----------|----------|
-| PERSONAL                          |        |                |          |          |
-| EQUIPOS                           |        |                |          |          |
-| LICENCIAS ACTIVOS DIGITALES       |        |                |          |          |
-| TRANSPORTE                        |        |                |          |          |
-| REGISTRO DE PROPIEDAD INTELECTUAL |        |                |          |          |
-| PUBLICIDAD                        |        |                |          |          |
-| TOTAL                             |        |                |          |          |
-
-### Presupuesto de la Operación
-
-**Costos Fijos**
-
-Costos que se mantienen independientes del número de productos o clientes, estime su valor aproximado mensual.
-
-| Rubro | Valor mensual |
-|-------|--------------|
-|       |              |
-|       |              |
-|       |              |
-
-**Costos Variables**
-
-Son costos asociados a la cantidad de productos o clientes.
-
-| Rubro | Valor por unidad o cliente |
-|-------|---------------------------|
-|       |                           |
-|       |                           |
-|       |                           |
+- 1.410.000 + 110.000 + 531.250 = 2.051.250 COP/mes.
 
 ## 1.2 Riesgos
 
