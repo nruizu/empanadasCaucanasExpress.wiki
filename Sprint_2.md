@@ -32,7 +32,7 @@ Supuesto para estimación de desarrollo inicial: 2 meses de construcción y pues
 | SMS confirmación vía Twilio | ~220 COP por SMS |
 | Reparto a domicilio (si aplica) | según distancia y operador |
 
-## 1.3 Estimado mensual (500 SMS Twilio + 250 transacciones)
+## 1.3 Estimado mensual
 
 Supuestos usados para el estimado:
 
