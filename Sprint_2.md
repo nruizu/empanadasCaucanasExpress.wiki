@@ -36,6 +36,26 @@ Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta
 | SMS confirmacion via Twilio | ~220 COP por SMS |
 | Reparto a domicilio (si aplica) | segun distancia y operador |
 
+## 1.3 Estimado mensual (500 SMS Twilio + 250 transacciones)
+
+Supuestos usados para el estimado:
+
+- 500 SMS de confirmacion al mes.
+- 250 transacciones/mes por pasarela.
+- Comision pasarela estimada: 3,5% + 900 COP por transaccion.
+- Ticket promedio estimado por transaccion: 35.000 COP.
+
+Calculo de costos variables del escenario:
+
+- Twilio: 500 x 220 = 110.000 COP/mes.
+- Pasarela (componente fijo): 250 x 900 = 225.000 COP/mes.
+- Pasarela (componente porcentual): 250 x 35.000 x 3,5% = 306.250 COP/mes.
+- Pasarela total estimada: 531.250 COP/mes.
+
+Estimado mensual total (costos fijos + Twilio + pasarela):
+
+- 1.600.000 + 110.000 + 531.250 = 2.241.250 COP/mes.
+
 ## 1.3 Twilio: limites de 500 o 1000 mensajes al mes
 
 Se consideran dos escenarios para SMS de confirmacion:
