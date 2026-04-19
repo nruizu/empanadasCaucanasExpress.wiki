@@ -21,11 +21,11 @@ Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta
 | Rubro | Valor mensual (COP) |
 |---|---:|
 | Hosting en Railway (frontend + backend + BD, plan base estimado) | 200.000 |
-| Soporte y mantenimiento evolutivo (bolsa de horas del equipo) | 2.700.000 |
+| Soporte y mantenimiento evolutivo (bolsa de horas del equipo) | 1.200.000 |
 | Dominio y certificados (prorrateado mensual) | 10.000 |
 | Herramientas operativas (monitoreo/logs, diseno, colaboracion) | 70.000 |
 | Servicios administrativos y conectividad | 120.000 |
-| **Total costos fijos/mes** | **3.100.000** |
+| **Total costos fijos/mes** | **1.600.000** |
 
 ### 1.2.2 Costos Variables
 
