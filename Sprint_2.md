@@ -56,49 +56,6 @@ Estimado mensual total (costos fijos + Twilio + pasarela):
 
 - 1.600.000 + 110.000 + 531.250 = 2.241.250 COP/mes.
 
-## 1.3 Twilio: limites de 500 o 1000 mensajes al mes
-
-Se consideran dos escenarios para SMS de confirmacion:
-
-- Escenario A (500 SMS/mes): 500 x 220 = 110.000 COP/mes.
-- Escenario B (1000 SMS/mes): 1000 x 220 = 220.000 COP/mes.
-
-Nota: el costo real depende del pais/destino, tipo de numero y tarifa vigente de Twilio. Se recomienda mantener tope mensual y alertas de consumo para no exceder el presupuesto.
-
-## 1.4 Pasarela de pago (pendiente de seleccion)
-
-Actualmente no hay pasarela de pago integrada en el codigo. Se recomienda evaluar al menos 2 proveedores (por ejemplo Wompi, Mercado Pago, PayU o ePayco) con estos criterios:
-
-- Costo por transaccion y costo fijo por cobro.
-- Facilidad de integracion con Django/Next.js.
-- Soporte de PSE, tarjetas y billeteras en Colombia.
-- Tiempos de abono y calidad de soporte.
-- Webhooks y conciliacion de pagos para reportes.
-
-## 1.5 Hallazgos tecnicos del proyecto (revision de codigo)
-
-Tecnologias/herramientas identificadas en el repositorio:
-
-- Backend: Django + Django REST Framework + Token Auth.
-- Base de datos: PostgreSQL.
-- Frontend: Next.js + React + TypeScript.
-- Infra local y despliegue actual de desarrollo: Docker Compose.
-- Geocodificacion de direcciones: Nominatim (OpenStreetMap) via requests.
-- Visualizacion/reportes: matplotlib, numpy, seaborn.
-
-Sobre pagos y mensajeria:
-
-- No se detecto SDK o dependencia de pasarela de pago integrada aun.
-- No se detecto dependencia instalada de Twilio en requirements actuales; se considera integracion planificada para mensajes de confirmacion.
-
-## 1.6 Recomendaciones financieras rapidas
-
-- Definir presupuesto objetivo mensual maximo para operacion (ejemplo: 3,5M COP/mes).
-- Implementar control de gasto por SMS con topes y alertas.
-- Modelar margen neto por pedido incorporando comision de pasarela y SMS.
-- Revisar costos reales durante 2-3 meses y ajustar las estimaciones.
-
-
 ## 1.1 Finanzas
 
 ### Presupuesto Pre-Operación
