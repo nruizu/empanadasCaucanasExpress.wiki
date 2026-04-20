@@ -334,46 +334,8 @@ Después de identificar y analizar los riesgos del proyecto, se propone al menos
 - **Consultado (C):** Product Owner, Stakeholder
 
 
-# Protocolo Pruebas de Usabilidad
-
-## Funcionalidades Sprint-01
-
-Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba Sprint-01](CasosDePrueba).
-
-| Funcionalidad (FR) | Tipo de Prueba | Justificación |
-|-------------------|----------------|---------------|
-| FR1               |                |               |
-| FR2               |                |               |
-| FR3               |                |               |
-| FR4               |                |               |
-| FR5               |                |               |
-| FR6               |                |               |
-| FR7               |                |               |
-
-## Funcionalidades Sprint-02
-
-Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba Sprint-02](CasosDePrueba2).
-
-| Funcionalidad (FR) | Tipo de Prueba | Justificación |
-|-------------------|----------------|---------------|
-| FR1               |                |               |
-| FR2               |                |               |
-| FR3               |                |               |
-| FR4               |                |               |
-| FR5               |                |               |
-| FR6               |                |               |
-| FR7               |                |               |
-| FR8               |                |               |
-| FR9               |                |               |
-
-
-# Sección 2 
-
-
 #  Protocolo Pruebas de Usabilidad  
 Empanadas Caucanas Express - Sistema de Pedidos en Línea  
-
----
 
 ##  Protocolo
 
@@ -385,14 +347,7 @@ Se planifican pruebas de usabilidad con usuarios finales del sistema, consideran
 
 El objetivo es evaluar la **facilidad de uso, eficiencia y satisfacción** del sistema en tareas reales.
 
-Nota:  
-Este documento corresponde únicamente a la **planeación**.  
-La ejecución se realizará en el **Sprint 3**.
-
----
-
 ##  Tareas
-
 ###  Cliente Final
 - Explorar el catálogo de productos  
 - Buscar un producto específico  
@@ -424,15 +379,11 @@ La ejecución se realizará en el **Sprint 3**.
 - Actualizar estado del pedido  
 - Confirmar entrega  
 
----
-
 ### Validación de tareas
 
 - ¿Las tareas están redactadas de forma comprensible?  
 
 - ¿Las tareas representan objetivos reales del usuario?  
-
----
 
 ##  Hipótesis y Preguntas
 
@@ -444,8 +395,6 @@ La ejecución se realizará en el **Sprint 3**.
 - Los administradores podrán gestionar el sistema sin dificultad  
 - Los repartidores podrán acceder rápidamente a la información crítica  
 
----
-
 ###  Preguntas de investigación
 
 - ¿Los usuarios pueden completar un pedido sin ayuda?  
@@ -453,8 +402,6 @@ La ejecución se realizará en el **Sprint 3**.
 - ¿Es clara la diferencia entre pedido inmediato y programado?  
 - ¿Los administradores encuentran fácilmente las funciones clave?  
 - ¿Los repartidores acceden rápidamente a la información necesaria?  
-
----
 
 ###  Criterios de evaluación
 
@@ -464,8 +411,6 @@ La ejecución se realizará en el **Sprint 3**.
 - Número de clics  
 - Nivel de satisfacción del usuario  
 
----
-
 ### Validación
 
 - ¿Las hipótesis están formuladas con base en el diseño o supuestos previos?  
@@ -474,4 +419,32 @@ La ejecución se realizará en el **Sprint 3**.
 
 - ¿Los criterios de evaluación son medibles?  
 
----
+## Funcionalidades Sprint-01
+
+Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba Sprint-01](CasosDePrueba).
+
+| Funcionalidad (FR) | Tipo de Prueba | Justificación |
+|-------------------|----------------|---------------|
+| FR1               |                |               |
+| FR2               |                |               |
+| FR3               |                |               |
+| FR4               |                |               |
+| FR5               |                |               |
+| FR6               |                |               |
+| FR7               |                |               |
+
+## Funcionalidades Sprint-02
+
+Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba Sprint-02](CasosDePrueba2).
+
+| Funcionalidad (FR) | Tipo de Prueba | Justificación |
+|-------------------|----------------|---------------|
+| FR1               |                |               |
+| FR2               |                |               |
+| FR3               |                |               |
+| FR4               |                |               |
+| FR5               |                |               |
+| FR6               |                |               |
+| FR7               |                |               |
+| FR8               |                |               |
+| FR9               |                |               |
