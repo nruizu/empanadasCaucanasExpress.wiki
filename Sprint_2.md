@@ -112,3 +112,115 @@ Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba 
 | FR7               |                |               |
 | FR8               |                |               |
 | FR9               |                |               |
+
+
+#Sección 2 #  Protocolo Pruebas de Usabilidad  
+Empanadas Caucanas Express - Sistema de Pedidos en Línea  
+
+---
+
+##  Protocolo
+
+Se planifican pruebas de usabilidad con usuarios finales del sistema, considerando los siguientes perfiles:
+
+- Clientes finales  
+- Administradores del restaurante  
+- Repartidores  
+
+El objetivo es evaluar la **facilidad de uso, eficiencia y satisfacción** del sistema en tareas reales.
+
+Nota:  
+Este documento corresponde únicamente a la **planeación**.  
+La ejecución se realizará en el **Sprint 3**.
+
+---
+
+##  Tareas
+
+###  Cliente Final
+- Explorar el catálogo de productos  
+- Buscar un producto específico  
+- Agregar productos al carrito  
+- Modificar cantidades en el carrito  
+- Programar pedido (inmediato o futuro)  
+- Ingresar datos de entrega  
+- Confirmar pedido  
+
+###  Cliente Recurrente
+- Iniciar sesión  
+- Seleccionar productos desde historial  
+- Programar pedido futuro  
+- Confirmar pedido  
+- Consultar pedidos realizados  
+
+###  Administrador
+- Iniciar sesión  
+- Acceder al panel de administración  
+- Crear/editar productos  
+- Gestionar catálogo  
+- Visualizar pedidos  
+- Asignar pedidos a repartidores  
+
+### Repartidor
+- Iniciar sesión  
+- Consultar pedidos asignados  
+- Ver detalles del pedido  
+- Actualizar estado del pedido  
+- Confirmar entrega  
+
+---
+
+### ✔️ Validación de tareas
+
+- ¿Las tareas están redactadas de forma comprensible?  
+  ✔️ Sí, usan lenguaje claro y orientado al usuario  
+
+- ¿Las tareas representan objetivos reales del usuario?  
+  ✔️ Sí, corresponden a flujos reales del sistema (compra, gestión y entrega)  
+
+---
+
+## 🔍 Hipótesis y Preguntas
+
+###  Hipótesis
+
+- Los usuarios podrán completar las tareas principales sin asistencia  
+- La interfaz será intuitiva para usuarios con conocimientos básicos  
+- El flujo de compra será rápido y sin fricción  
+- Los administradores podrán gestionar el sistema sin dificultad  
+- Los repartidores podrán acceder rápidamente a la información crítica  
+
+---
+
+###  Preguntas de investigación
+
+- ¿Los usuarios pueden completar un pedido sin ayuda?  
+- ¿Existen puntos de confusión en el flujo de compra?  
+- ¿Es clara la diferencia entre pedido inmediato y programado?  
+- ¿Los administradores encuentran fácilmente las funciones clave?  
+- ¿Los repartidores acceden rápidamente a la información necesaria?  
+
+---
+
+###  Criterios de evaluación
+
+- Tiempo para completar tareas  
+- Tasa de éxito  
+- Número de errores  
+- Número de clics  
+- Nivel de satisfacción del usuario  
+
+---
+
+### ✔️ Validación
+
+- ¿Las hipótesis están formuladas con base en el diseño o supuestos previos?  
+  ✔️ Sí, se basan en el diseño de la interfaz y flujos definidos  
+
+- ¿Las preguntas de investigación están alineadas con las tareas?  
+  ✔️ Sí, evalúan directamente los flujos ejecutados por los usuarios  
+
+- ¿Los criterios de evaluación son medibles?  
+  ✔️ Sí, incluyen métricas cuantificables (tiempo, éxito, errores, satisfacción)  
+
+---
