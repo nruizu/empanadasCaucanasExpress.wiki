@@ -52,33 +52,286 @@ Estimado mensual total (costos fijos + Twilio + pasarela):
 
 - 1.410.000 + 110.000 + 531.250 = 2.051.250 COP/mes.
 
-## 1.2 Riesgos
-
-### Inventario de Riesgos
-
-| Código | Riesgo            | Descripción                                                        |
-|--------|------------------|---------------------------------------------------------------------|
-| R1     | Falla del servidor | Interrupción de la potencia durante 5 minutos por falla en la UPS |
-| R2     | (...)            |                                                                     |
-
-### Matriz de Probabilidad e Impacto
-
-| Probabilidad \ Impacto | Despreciable   | Marginal         | Moderado        | Crítico         | Catastrófico    |
-|------------------------|----------------|------------------|-----------------|-----------------|-----------------|
-| Seguro                 | Riesgo Bajo    | Riesgo Moderado  | Riesgo Alto     | Riesgo Extremo  | Riesgo Extremo  |
-| Muy Probable           | Riesgo Mínimo  | Riesgo Bajo      | Riesgo Moderado | Riesgo Moderado | Riesgo Extremo  |
-| Posible                | Riesgo Mínimo  | Riesgo Bajo      | Riesgo Moderado | Riesgo Moderado | Riesgo Alto     |
-| Poco Probable          | Riesgo Mínimo  | Riesgo Bajo      | Riesgo Bajo     | Riesgo Moderado | Riesgo Alto     |
-| Raro                   | Riesgo Mínimo  | Riesgo Mínimo    | Riesgo Bajo     | Riesgo Moderado | Riesgo Alto     |
-
-### Matriz RACI
-
-| Actividad de gestión de riesgos | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder | (...)|
-|--------------------------------|--------------------|-------------------|----------------|-------------|-------|
-| 1. Identificar riesgos         | A                  | R                 | C              | I           |       |
-| 2. (...)                       |                     |                    |                |               |        |
-
-### Estrategias de Mitigación
+# 1.2 Riesgos
+ 
+## Inventario de Riesgos
+ 
+| Código | Riesgo | Descripción |
+|--------|--------|-------------|
+| R1 | Falla del servidor | Interrupción de la potencia durante 5 minutos por falla en la UPS, causando caída de la plataforma y pérdida temporal de operaciones |
+| R2 | Cambios de requisitos en el proyecto | El cliente solicita cambios significativos en los requisitos durante el desarrollo, afectando alcance, cronograma y presupuesto |
+| R3 | Retrasos en el cronograma | Demoras en hitos de desarrollo críticos debido a complejidad técnica no prevista o disponibilidad limitada del equipo |
+| R4 | Falta de adopción del cliente | El usuario administrativo (dueño del restaurante) no adopta completamente la plataforma, continuando con procesos manuales por resistencia al cambio |
+| R5 | Pérdida de datos | Fallo en la base de datos o en el sistema de respaldos, causando pérdida de información de pedidos, clientes o historial de ventas |
+| R6 | Vulnerabilidades de seguridad | Exposición de datos sensibles de clientes (direcciones, números de teléfono, historial de compras) por fallas en la implementación de seguridad |
+| R7 | Bajo rendimiento de la plataforma | Tiempos de carga lentos o problemas de escalabilidad cuando aumenta el número concurrente de usuarios |
+| R8 | Incompatibilidad con navegadores | La plataforma no funciona correctamente en navegadores antiguos o menos populares, excluyendo usuarios potenciales |
+| R9 | Falta de capacitación del personal | El administrador y los repartidores no están debidamente capacitados en el uso de la plataforma, causando errores operativos |
+| R10 | Integración fallida de pasarelas de pago | Problemas en la integración del sistema de pagos, impidiendo que los clientes completen transacciones |
+| R11 | Comunicación deficiente con el cliente | Falta de claridad en requisitos, expectativas o entregables, generando desalineación y conflictos durante el proyecto |
+| R12 | Dependencia de proveedores terceros | Falla de servicios de hosting, CDN o APIs externas que la plataforma requiere para funcionar correctamente |
+ 
+## Matriz de Probabilidad e Impacto
+ 
+| Probabilidad \ Impacto | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
+|------------------------|---|---|---|---|---|
+| **Seguro** | Riesgo Bajo | Riesgo Moderado | Riesgo Alto | Riesgo Extremo | Riesgo Extremo |
+| **Muy Probable** | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado | Riesgo Moderado | Riesgo Extremo |
+| **Posible** | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado | Riesgo Moderado | Riesgo Alto |
+| **Poco Probable** | Riesgo Mínimo | Riesgo Bajo | Riesgo Bajo | Riesgo Moderado | Riesgo Alto |
+| **Raro** | Riesgo Mínimo | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado | Riesgo Alto |
+ 
+### Ubicación de Riesgos en la Matriz
+ 
+| Código Riesgo | Probabilidad | Impacto | Clasificación | Justificación |
+|---|---|---|---|---|
+| **R1** - Falla del servidor | Poco Probable | Crítico | **Riesgo Moderado** | Aunque es poco probable, el impacto es crítico pues detiene operaciones. Se mitiga con infraestructura redundante. |
+| **R2** - Cambios de requisitos | Muy Probable | Crítico | **Riesgo Moderado** | En proyectos con clientes, los cambios son frecuentes. El impacto es moderado-crítico si son tardíos. |
+| **R3** - Retrasos cronograma | Posible | Moderado | **Riesgo Moderado** | Riesgo típico en desarrollo de software. Impacto moderado en cronograma y presupuesto. |
+| **R4** - Falta de adopción cliente | Posible | Crítico | **Riesgo Moderado** | Sin adopción, el proyecto falla operacionalmente. Pero mitiga con capacitación y soporte. |
+| **R5** - Pérdida de datos | Poco Probable | Catastrófico | **Riesgo Alto** | Muy poco probable con buenas prácticas, pero el impacto es catastrófico para el negocio. |
+| **R6** - Vulnerabilidades seguridad | Posible | Crítico | **Riesgo Moderado** | La seguridad es crítica. Se mitiga con análisis estático (Bandit), pruebas y buenas prácticas (PEP 8). |
+| **R7** - Bajo rendimiento | Posible | Moderado | **Riesgo Moderado** | Probable con crecimiento de usuarios. Impacto moderado en experiencia del usuario. |
+| **R8** - Incompatibilidad navegadores | Posible | Marginal | **Riesgo Bajo** | Impacto marginal pues afecta solo a usuarios de navegadores antiguos. |
+| **R9** - Falta capacitación personal | Muy Probable | Moderado | **Riesgo Bajo** | Sin capacitación adecuada es probable. Impacto moderado pero mitigable con documentación y soporte. |
+| **R10** - Integración pasarelas pago | Poco Probable | Crítico | **Riesgo Moderado** | Las integraciones de terceros tienen riesgos, pero se prueba en etapas tempranas. |
+| **R11** - Comunicación deficiente | Muy Probable | Moderado | **Riesgo Bajo** | Riesgo común, pero el equipo mantiene comunicación regular con el cliente para mitigarlo. |
+| **R12** - Dependencia proveedores | Poco Probable | Crítico | **Riesgo Moderado** | Los proveedores terceros son confiables, pero el impacto es crítico si fallan. Se mitiga con SLAs. |
+ 
+## Matriz RACI
+ 
+Matriz RACI (R: Responsible, A: Accountable, C: Consulted, I: Informed).
+ 
+| Actividad de gestión de riesgos | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder | Dueño del Restaurante (DR) |
+|---|---|---|---|---|---|
+| 1. Identificar riesgos | A | R | C | I | C |
+| 2. Analizar probabilidad e impacto | A | C | R | I | I |
+| 3. Priorizar riesgos | A | R | C | C | I |
+| 4. Diseñar estrategias de mitigación | A | C | R | C | C |
+| 5. Implementar planes de mitigación | C | R | R | I | C |
+| 6. Monitorear riesgos | A | R | C | I | I |
+| 7. Ejecutar planes de contingencia | R | R | R | C | C |
+| 8. Comunicar estado de riesgos | A | R | C | C | C |
+ 
+**Leyenda:**
+- **R (Responsible):** Quién ejecuta la tarea
+- **A (Accountable):** Quién es responsable final del resultado
+- **C (Consulted):** Quién brinda información o perspectiva
+- **I (Informed):** Quién necesita estar informado sobre el resultado
+ 
+## Estrategias de Mitigación
+ 
+Después de identificar y analizar los riesgos del proyecto, se propone al menos una estrategia para mitigar o controlar cada uno de ellos. Estas estrategias están alineadas con los responsables, son acordes a la probabilidad de ocurrencia y buscan reducir de manera efectiva el impacto de cada riesgo.
+ 
+### R1 - Falla del servidor
+ 
+**Descripción del riesgo:** Interrupción de la potencia durante 5 minutos por falla en la UPS, causando caída de la plataforma y pérdida temporal de operaciones.
+ 
+**Estrategia de Mitigación:** 
+- **Enfoque:** Prevención y recuperación
+- **Acciones:**
+  1. Implementar infraestructura redundante con múltiples servidores en diferentes ubicaciones geográficas (High Availability)
+  2. Configurar load balancers para distribuir el tráfico automáticamente
+  3. Establecer contratos de servicio (SLA) con el proveedor de hosting que garanticen 99.9% de disponibilidad
+  4. Realizar pruebas mensuales de failover para asegurar que la conmutación automática funciona correctamente
+  5. Mantener un sistema de monitoreo 24/7 que alerte sobre caídas inmediatas
+- **Responsable (R):** Tech Lead
+- **Accountable (A):** Product Owner
+- **Consultado (C):** Scrum Master, Stakeholder
+ 
+### R2 - Cambios de requisitos en el proyecto
+ 
+**Descripción del riesgo:** El cliente solicita cambios significativos en los requisitos durante el desarrollo, afectando alcance, cronograma y presupuesto.
+ 
+**Estrategia de Mitigación:**
+- **Enfoque:** Control y comunicación
+- **Acciones:**
+  1. Establecer un proceso formal de gestión de cambios con el cliente que incluya evaluación de impacto
+  2. Realizar sesiones de validación de requisitos al final de cada sprint para confirmar alineación con el cliente
+  3. Mantener una lista de cambios solicitados y priorizar según criticidad y costo de implementación
+  4. Documentar el alcance del proyecto de forma clara en el contrato para evitar interpretaciones diferentes
+  5. Establecer límites de cambios permitidos sin costo adicional vs. cambios que generan reprogramación
+- **Responsable (R):** Scrum Master
+- **Accountable (A):** Product Owner
+- **Consultado (C):** Tech Lead, Dueño del Restaurante
+ 
+### R3 - Retrasos en el cronograma
+ 
+**Descripción del riesgo:** Demoras en hitos de desarrollo críticos debido a complejidad técnica no prevista o disponibilidad limitada del equipo.
+ 
+**Estrategia de Mitigación:**
+- **Enfoque:** Planificación y adaptación
+- **Acciones:**
+  1. Incluir colchones de tiempo (buffers) en la estimación de tareas complejas (30-40% adicional)
+  2. Identificar dependencias críticas entre tareas y realizar pruebas técnicas tempranas para detectar complejidad
+  3. Mantener un equipo escalable con roles definidos para poder incorporar recursos si es necesario
+  4. Realizar revisiones de avance bi-semanales para identificar desviaciones tempranas
+  5. Priorizar funcionalidades por valor de negocio para asegurar que el MVP esté disponible a tiempo
+- **Responsable (R):** Scrum Master
+- **Accountable (A):** Tech Lead
+- **Consultado (C):** Product Owner
+ 
+### R4 - Falta de adopción del cliente
+ 
+**Descripción del riesgo:** El usuario administrativo (dueño del restaurante) no adopta completamente la plataforma, continuando con procesos manuales por resistencia al cambio.
+ 
+**Estrategia de Mitigación:**
+- **Enfoque:** Capacitación y soporte
+- **Acciones:**
+  1. Desarrollar documentación clara y videos tutoriales para cada funcionalidad principal
+  2. Realizar sesiones de capacitación presencial (mínimo 2 sesiones) con el dueño y administrador antes del go-live
+  3. Establecer un período de soporte intenso (2-4 semanas post-lanzamiento) con disponibilidad para resolver dudas
+  4. Crear un manual de usuario en formato digital e impreso con pasos paso a paso
+  5. Diseñar la interfaz de administrador pensando en usabilidad para usuarios no técnicos (botones claros, flujos intuitivos)
+  6. Realizar seguimiento mensual en los primeros 3 meses para evaluar uso real y ajustar según necesidad
+- **Responsable (R):** Product Owner, Scrum Master
+- **Accountable (A):** Product Owner
+- **Consultado (C):** Tech Lead, Dueño del Restaurante
+ 
+### R5 - Pérdida de datos
+ 
+**Descripción del riesgo:** Fallo en la base de datos o en el sistema de respaldos, causando pérdida de información de pedidos, clientes o historial de ventas.
+ 
+**Estrategia de Mitigación:**
+- **Enfoque:** Prevención y recuperación
+- **Acciones:**
+  1. Implementar respaldos automáticos diarios con replicación en múltiples ubicaciones geográficas
+  2. Realizar pruebas de restauración mensual para verificar que los respaldos se pueden recuperar correctamente
+  3. Utilizar bases de datos con características de redundancia y clustering (ej: PostgreSQL con replicación)
+  4. Establecer retención de respaldos de al menos 30 días para recuperarse de eliminaciones accidentales
+  5. Implementar auditoría de cambios en la base de datos para rastrear modificaciones sospechosas
+  6. Documentar y practicar procedimientos de recuperación ante desastres (Disaster Recovery Plan)
+- **Responsable (R):** Tech Lead
+- **Accountable (A):** Tech Lead
+- **Consultado (C):** Stakeholder, Product Owner
+ 
+### R6 - Vulnerabilidades de seguridad
+ 
+**Descripción del riesgo:** Exposición de datos sensibles de clientes (direcciones, números de teléfono, historial de compras) por fallas en la implementación de seguridad.
+ 
+**Estrategia de Mitigación:**
+- **Enfoque:** Implementación y validación de seguridad
+- **Acciones:**
+  1. Utilizar análisis estático de seguridad (Bandit) en el pipeline de CI/CD para detectar vulnerabilidades comunes antes del deployment
+  2. Implementar validación de entrada en todas las formas para prevenir inyección SQL y XSS
+  3. Encriptar datos sensibles en reposo (contraseñas con bcrypt o similar) y en tránsito (HTTPS obligatorio)
+  4. Seguir el estándar PEP 8 y mejores prácticas de codificación para minimizar vulnerabilidades
+  5. Realizar pruebas de seguridad manuales (penetration testing) antes del go-live
+  6. Implementar rate limiting y protección contra fuerza bruta en endpoints de autenticación
+  7. Mantener dependencias actualizadas y aplicar parches de seguridad inmediatamente
+- **Responsable (R):** Tech Lead
+- **Accountable (A):** Tech Lead
+- **Consultado (C):** Product Owner, Stakeholder
+ 
+### R7 - Bajo rendimiento de la plataforma
+ 
+**Descripción del riesgo:** Tiempos de carga lentos o problemas de escalabilidad cuando aumenta el número concurrente de usuarios.
+ 
+**Estrategia de Mitigación:**
+- **Enfoque:** Optimización y escalabilidad
+- **Acciones:**
+  1. Realizar pruebas de carga durante el desarrollo para identificar cuellos de botella antes del lanzamiento
+  2. Implementar caché (Redis) para datos que se consultan frecuentemente (menú, productos)
+  3. Optimizar queries de base de datos usando índices y evitando N+1 queries
+  4. Usar CDN para servir contenido estático (imágenes, CSS, JavaScript) desde servidores geográficamente cercanos
+  5. Implementar paginación en listados largos para reducir consumo de memoria
+  6. Monitorear continuamente métricas de rendimiento (tiempo de respuesta, uso de CPU/memoria) con alertas
+  7. Diseñar arquitectura escalable horizontalmente desde el inicio del proyecto
+- **Responsable (R):** Tech Lead
+- **Accountable (A):** Tech Lead
+- **Consultado (C):** Product Owner
+ 
+### R8 - Incompatibilidad con navegadores
+ 
+**Descripción del riesgo:** La plataforma no funciona correctamente en navegadores antiguos o menos populares, excluyendo usuarios potenciales.
+ 
+**Estrategia de Mitigación:**
+- **Enfoque:** Diseño compatible y pruebas
+- **Acciones:**
+  1. Definir lista de navegadores soportados (ej: Chrome 90+, Firefox 88+, Safari 14+, Edge 90+)
+  2. Usar frameworks y librerías modernas que soporten estándares web (React, Django)
+  3. Realizar pruebas de compatibilidad en navegadores reales antes de cada release
+  4. Implementar fallbacks para características no soportadas en navegadores antiguos
+  5. Usar polyfills cuando sea necesario para características de JavaScript modernas
+  6. Probar en dispositivos móviles (iOS, Android) para asegurar responsive design
+- **Responsable (R):** Tech Lead
+- **Accountable (A):** Tech Lead
+- **Consultado (C):** Product Owner
+ 
+### R9 - Falta de capacitación del personal
+ 
+**Descripción del riesgo:** El administrador y los repartidores no están debidamente capacitados en el uso de la plataforma, causando errores operativos.
+ 
+**Estrategia de Mitigación:**
+- **Enfoque:** Capacitación y soporte continuo
+- **Acciones:**
+  1. Crear manual de usuario detallado con screenshots y explicaciones paso a paso para cada rol
+  2. Grabar videos tutoriales de 2-3 minutos para funcionalidades clave (crear pedido, asignar repartidor, ver reportes)
+  3. Realizar 2-3 sesiones de capacitación presencial antes del go-live (administrador, repartidores, dueño)
+  4. Establecer un sistema de soporte técnico con disponibilidad los primeros 30 días post-lanzamiento
+  5. Crear guía rápida de referencia (1-2 páginas) para situaciones comunes
+  6. Realizar seguimiento post-capacitación en la primera semana para identificar dudas
+  7. Incluir capacitación en el onboarding de cualquier nuevo personal que se incorpore después del lanzamiento
+- **Responsable (R):** Product Owner, Scrum Master
+- **Accountable (A):** Product Owner
+- **Consultado (C):** Tech Lead, Dueño del Restaurante
+ 
+### R10 - Integración fallida de pasarelas de pago
+ 
+**Descripción del riesgo:** Problemas en la integración del sistema de pagos, impidiendo que los clientes completen transacciones.
+ 
+**Estrategia de Mitigación:**
+- **Enfoque:** Validación temprana y alternativas
+- **Acciones:**
+  1. Realizar integración de pasarela de pago en etapa temprana del proyecto (no esperar al final)
+  2. Utilizar sandbox de la pasarela de pago durante desarrollo para probar sin dinero real
+  3. Implementar manejo robusto de errores y reintentos automáticos en transacciones fallidas
+  4. Probar casos edge (monto cero, moneda diferente, timeout de red) antes del go-live
+  5. Mantener documentación clara de la integración con ejemplos de requests/responses
+  6. Establecer contacto directo con soporte técnico del proveedor de pagos para resolución rápida de incidentes
+  7. Tener plan B: método alternativo de pago (transferencia bancaria, pago en efectivo al recoger) si pasarela falla
+  8. Monitorear tasa de éxito de transacciones diariamente post-lanzamiento
+- **Responsable (R):** Tech Lead
+- **Accountable (A):** Tech Lead
+- **Consultado (C):** Product Owner, Stakeholder
+ 
+### R11 - Comunicación deficiente con el cliente
+ 
+**Descripción del riesgo:** Falta de claridad en requisitos, expectativas o entregables, generando desalineación y conflictos durante el proyecto.
+ 
+**Estrategia de Mitigación:**
+- **Enfoque:** Comunicación regular y documentación
+- **Acciones:**
+  1. Establecer reuniones de sincronización regulares (mínimo bi-semanales) con el cliente
+  2. Documentar todos los acuerdos en actas de reunión que sean revisadas y aprobadas por ambas partes
+  3. Mantener un registro de requisitos clara y accesible (backlog del producto) que se revisa con el cliente
+  4. Usar herramientas de comunicación asincrónica (ej: email, Slack) para documentar decisiones importantes
+  5. Realizar demostraciones de funcionalidades completadas al final de cada sprint
+  6. Crear un documento de expectativas al inicio del proyecto que defina alcance, cronograma y presupuesto
+  7. Identificar puntos de contacto únicos del cliente para evitar confusiones por múltiples canales de comunicación
+  8. Realizar retros regulares para identificar y resolver problemas de comunicación
+- **Responsable (R):** Product Owner, Scrum Master
+- **Accountable (A):** Product Owner
+- **Consultado (C):** Tech Lead
+ 
+### R12 - Dependencia de proveedores terceros
+ 
+**Descripción del riesgo:** Falla de servicios de hosting, CDN o APIs externas que la plataforma requiere para funcionar correctamente.
+ 
+**Estrategia de Mitigación:**
+- **Enfoque:** Diversificación y monitoreo
+- **Acciones:**
+  1. Seleccionar proveedores de hosting con SLA mínimo de 99.9% de disponibilidad y historial comprobado
+  2. Utilizar múltiples proveedores o regiones cuando sea posible para reducir dependencia de uno solo
+  3. Implementar circuit breakers y fallbacks para APIs externas (ej: si servicio de maps falla, mostrar dirección textual)
+  4. Monitorear proactivamente salud de servicios terceros con alertas en tiempo real
+  5. Tener documentación clara del impacto si cada servicio tercero falla
+  6. Realizar pruebas periódicas de degradación (qué funciona si X servicio cae)
+  7. Establecer SLAs en contratos con proveedores críticos
+  8. Mantener comunicación directa con soporte de proveedores críticos para resolución rápida
+- **Responsable (R):** Tech Lead
+- **Accountable (A):** Tech Lead
+- **Consultado (C):** Product Owner, Stakeholder
 
 
 # Protocolo Pruebas de Usabilidad
@@ -173,13 +426,11 @@ La ejecución se realizará en el **Sprint 3**.
 
 ---
 
-### ✔️ Validación de tareas
+### Validación de tareas
 
 - ¿Las tareas están redactadas de forma comprensible?  
-  ✔️ Sí, usan lenguaje claro y orientado al usuario  
 
 - ¿Las tareas representan objetivos reales del usuario?  
-  ✔️ Sí, corresponden a flujos reales del sistema (compra, gestión y entrega)  
 
 ---
 
@@ -215,15 +466,12 @@ La ejecución se realizará en el **Sprint 3**.
 
 ---
 
-### ✔️ Validación
+### Validación
 
 - ¿Las hipótesis están formuladas con base en el diseño o supuestos previos?  
-  ✔️ Sí, se basan en el diseño de la interfaz y flujos definidos  
 
 - ¿Las preguntas de investigación están alineadas con las tareas?  
-  ✔️ Sí, evalúan directamente los flujos ejecutados por los usuarios  
 
 - ¿Los criterios de evaluación son medibles?  
-  ✔️ Sí, incluyen métricas cuantificables (tiempo, éxito, errores, satisfacción)  
 
 ---
