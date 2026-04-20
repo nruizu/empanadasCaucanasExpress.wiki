@@ -115,6 +115,8 @@ Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba 
 
 
 #Sección 2 
+
+
 #  Protocolo Pruebas de Usabilidad  
 Empanadas Caucanas Express - Sistema de Pedidos en Línea  
 
@@ -181,7 +183,7 @@ La ejecución se realizará en el **Sprint 3**.
 
 ---
 
-## 🔍 Hipótesis y Preguntas
+##  Hipótesis y Preguntas
 
 ###  Hipótesis
 
