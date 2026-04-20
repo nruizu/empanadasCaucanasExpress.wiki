@@ -114,7 +114,8 @@ Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba 
 | FR9               |                |               |
 
 
-#Sección 2 #  Protocolo Pruebas de Usabilidad  
+#Sección 2 
+#  Protocolo Pruebas de Usabilidad  
 Empanadas Caucanas Express - Sistema de Pedidos en Línea  
 
 ---
