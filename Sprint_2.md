@@ -1,6 +1,6 @@
 # Sección 1: Segunda versión del caso de negocio
 
-## 1.1 Presupuesto Pre-Operación
+## Presupuesto Pre-Operación
 
 Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta en marcha.
 
@@ -16,9 +16,9 @@ Dedicacion estimada por desarrollador: 9 horas/semana (6 por fuera + 3 de clase)
 | PUBLICIDAD (campana de lanzamiento) | campana | 600.000 | 1 | 600.000 |
 | **TOTAL** |  |  |  | **5.692.000** |
 
-## 1.2 Presupuesto de la Operación
+## Presupuesto de la Operación
 
-### 1.2.1 Costos Fijos (mensuales)
+### Costos Fijos (mensuales)
 
 | Rubro | Valor mensual (COP) |
 |---|---:|
@@ -27,7 +27,7 @@ Dedicacion estimada por desarrollador: 9 horas/semana (6 por fuera + 3 de clase)
 | Dominio | 10.000 |
 | **Total costos fijos/mes** | **1.410.000** |
 
-### 1.2.2 Costos Variables
+### Costos Variables
 
 | Rubro | Valor por unidad o cliente |
 |---|---:|
@@ -36,7 +36,7 @@ Dedicacion estimada por desarrollador: 9 horas/semana (6 por fuera + 3 de clase)
 | SMS confirmación vía Twilio | ~220 COP por SMS |
 | Reparto a domicilio (si aplica) | según distancia y operador |
 
-## 1.3 Estimado mensual
+## Estimado mensual
 
 Supuestos usados para el estimado:
 
