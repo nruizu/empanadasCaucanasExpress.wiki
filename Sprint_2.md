@@ -421,17 +421,7 @@ El objetivo es evaluar la **facilidad de uso, eficiencia y satisfacción** del s
 
 ## Funcionalidades Sprint-01
 
-Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba Sprint-01](CasosDePrueba).
-
-| Funcionalidad (FR) | Tipo de Prueba | Justificación |
-|-------------------|----------------|---------------|
-| FR1               |                |               |
-| FR2               |                |               |
-| FR3               |                |               |
-| FR4               |                |               |
-| FR5               |                |               |
-| FR6               |                |               |
-| FR7               |                |               |
+Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba Sprint-01](CasosDePrueba). En cuanto a las pruebas asociadas a las funcionalidades del Sprint 01, todas corresponden a **pruebas unitarias**, enfocadas en validar el correcto funcionamiento de cada componente de manera individual.
 
 ## Funcionalidades Sprint-02
 
