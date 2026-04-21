@@ -29,3 +29,22 @@
 | HU18: Visualizar historial de ventas | Venta manual aparece en historial y métricas | HTTP 200, venta manual reflejada en historial y agregaciones tras su registro | HTTP 200, venta manual reflejada en historial y agregaciones tras su registro |
 | HU18: Visualizar historial de ventas | Pedido con entrega a domicilio requiere dirección | HTTP 400, mensaje "dirección requerida para delivery" | HTTP 400, mensaje "dirección requerida para delivery" |
 | HU18: Visualizar historial de ventas | Pedido programado requiere fecha futura | HTTP 400, mensaje "fecha debe ser futura para scheduled" | HTTP 400, mensaje "fecha debe ser futura para scheduled" |
+| HU8: Recibir confirmación del pedido | Consultar notificaciones de una orden | HTTP 200, order.notifications.all() retorna 2, filtro por status retorna 1 | HTTP 200, order.notifications.all() retorna 2, filtro por status retorna 1 |
+| HU8: Recibir confirmación del pedido | Omitir notificación para pedido manual | HTTP 200, status="skipped", no se llama API Twilio, error_message contiene "manual" | HTTP 200, status="skipped", no se llama API Twilio, error_message contiene "manual" |
+| HU8: Recibir confirmación del pedido | Validar relación ForeignKey con Order | HTTP 200, OrderNotification se asocia correctamente con Order, relación bidireccional funciona | HTTP 200, OrderNotification se asocia correctamente con Order, relación bidireccional funciona |
+| HU17: Reportes de ventas | Retornar agregaciones y desglose | HTTP 200, contiene total_sales (sum), total_orders (count), avg_order_value, breakdown por delivery_method | HTTP 200, contiene total_sales (sum), total_orders (count), avg_order_value, breakdown por delivery_method |
+| HU17: Reportes de ventas | Rechazar acceso sin rol admin | Usuario no-admin: HTTP 403, admin: HTTP 200 | Usuario no-admin: HTTP 403, admin: HTTP 200 |
+| HU20: Historial de pedidos | Historial de ventas requiere rol admin | Usuario no-admin: HTTP 403, admin: HTTP 200 | Usuario no-admin: HTTP 403, admin: HTTP 200 |
+| HU20: Historial de pedidos | Métricas de ventas requiere rol admin | Usuario no-admin: HTTP 403, admin: HTTP 200 con agregaciones | Usuario no-admin: HTTP 403, admin: HTTP 200 con agregaciones |
+| HU20: Historial de pedidos | Registro de venta manual requiere admin | Usuario no-admin: HTTP 403, admin: HTTP 201 | Usuario no-admin: HTTP 403, admin: HTTP 201 |
+| HU20: Historial de pedidos | Lista de pedidos: GET es admin-only, POST es abierto | GET sin auth: HTTP 403, POST sin auth: HTTP 201 | GET sin auth: HTTP 403, POST sin auth: HTTP 201 |
+| HU20: Historial de pedidos | Filtrar historial por rango de fecha creación | HTTP 200, retorna solo pedidos creados en rango especificado | HTTP 200, retorna solo pedidos creados en rango especificado |
+| HU20: Historial de pedidos | Filtrar historial por rango de fecha servicio | HTTP 200, respeta fechas de pickup, scheduled, delivery | HTTP 200, respeta fechas de pickup, scheduled, delivery |
+| HU20: Historial de pedidos | Filtrar historial por método de entrega | HTTP 200, filtra por pickup, delivery, scheduled correctamente | HTTP 200, filtra por pickup, delivery, scheduled correctamente |
+| HU20: Historial de pedidos | Rechazar rango de fecha inválido | HTTP 400, mensaje especificando formato esperado (YYYY-MM-DD) | HTTP 400, mensaje especificando formato esperado (YYYY-MM-DD) |
+| HU20: Historial de pedidos | Registrar venta manual con items | HTTP 201, venta creada con items, total calculado correctamente | HTTP 201, venta creada con items, total calculado correctamente |
+| HU20: Historial de pedidos | Rechazar venta sin items | HTTP 400, mensaje "al menos un item es requerido" | HTTP 400, mensaje "al menos un item es requerido" |
+| HU20: Historial de pedidos | Rechazar venta con productos duplicados | HTTP 400, mensaje "producto duplicado en payload" | HTTP 400, mensaje "producto duplicado en payload" |
+| HU20: Historial de pedidos | Venta manual aparece en historial y métricas | HTTP 200, venta manual reflejada en historial y agregaciones tras su registro | HTTP 200, venta manual reflejada en historial y agregaciones tras su registro |
+| HU20: Historial de pedidos | Pedido con entrega a domicilio requiere dirección | HTTP 400, mensaje "dirección requerida para delivery" | HTTP 400, mensaje "dirección requerida para delivery" |
+| HU20: Historial de pedidos | Pedido programado requiere fecha futura | HTTP 400, mensaje "fecha debe ser futura para scheduled" | HTTP 400, mensaje "fecha debe ser futura para scheduled" |
