@@ -3,7 +3,9 @@
 ## 1.1 Presupuesto Pre-Operación
 
 Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta en marcha.
+
 Tarifa de trabajo usada: 17.000 COP/hora.
+
 Dedicacion estimada por desarrollador: 9 horas/semana (6 por fuera + 3 de clase), equivalente a 36 horas/mes.
 
 | RUBROS | UNIDAD | COSTO UNITARIO (COP) | CANTIDAD | SUBTOTAL (COP) |
