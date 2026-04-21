@@ -56,7 +56,7 @@ Estimado mensual total (costos fijos + Twilio + pasarela):
 
 - 822.000 + 110.000 + 531.250 = 1.463.250 COP/mes.
 
-# 1.2 Riesgos
+# Riesgos
  
 ## Inventario de Riesgos
  
