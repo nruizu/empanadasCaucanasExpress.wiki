@@ -416,6 +416,8 @@ El objetivo es evaluar la **facilidad de uso, eficiencia y satisfacción** del s
 
 - ¿Los criterios de evaluación son medibles?  
 
+# Pruebas Automáticas de Software
+
 ## Funcionalidades Sprint-01
 
 Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba Sprint-01](CasosDePrueba). En cuanto a las pruebas asociadas a las funcionalidades del Sprint 01, todas corresponden a **pruebas unitarias**, enfocadas en validar el correcto funcionamiento de cada componente de manera individual.
