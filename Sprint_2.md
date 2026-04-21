@@ -23,9 +23,9 @@ Dedicacion estimada por desarrollador: 9 horas/semana (6 por fuera + 3 de clase)
 | Rubro | Valor mensual (COP) |
 |---|---:|
 | Hosting en Railway (frontend + backend + BD, plan base estimado) | 200.000 |
-| Soporte y mantenimiento evolutivo (bolsa de horas del equipo) | 1.200.000 |
+| Soporte y mantenimiento evolutivo (bolsa de horas del equipo) | 612.000 |
 | Dominio | 10.000 |
-| **Total costos fijos/mes** | **1.410.000** |
+| **Total costos fijos/mes** | **822.000** |
 
 ### Costos Variables
 
@@ -54,7 +54,7 @@ Calculo de costos variables del escenario:
 
 Estimado mensual total (costos fijos + Twilio + pasarela):
 
-- 1.410.000 + 110.000 + 531.250 = 2.051.250 COP/mes.
+- 822.000 + 110.000 + 531.250 = 1.463.250 COP/mes.
 
 # 1.2 Riesgos
  
