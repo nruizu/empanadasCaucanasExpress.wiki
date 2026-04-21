@@ -439,12 +439,12 @@ Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba 
 
 | Funcionalidad (FR) | Tipo de Prueba | Justificación |
 |-------------------|----------------|---------------|
-| FR1               |                |               |
-| FR2               |                |               |
-| FR3               |                |               |
-| FR4               |                |               |
-| FR5               |                |               |
-| FR6               |                |               |
-| FR7               |                |               |
-| FR8               |                |               |
-| FR9               |                |               |
+| FR 7.1: Normalizar números telefónicos | Unit Testing | Valida la lógica aislada de normalización de teléfonos en diferentes formatos (con código de país, sin código, con prefijo 57, con caracteres especiales). Requiere 4 casos de prueba unitarios sin dependencias externas. |
+| FR 7.2: Construir mensajes de confirmación personalizados | Unit Testing | Valida que los mensajes se construyan correctamente según el tipo de entrega (pickup, delivery, scheduled). Requiere 3 casos de prueba unitarios que validen contenido de mensaje sin llamadas externas. |
+| FR 7.3: Validar credenciales de Twilio | Unit Testing | Valida que el sistema detecte la presencia completa de credenciales (TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, TWILIO_WHATSAPP_FROM). Requiere 2 casos de prueba unitarios para verificar completitud de configuración. |
+| FR 7.4: Enviar notificaciones por WhatsApp (Twilio API) | Integración | Valida el flujo completo de envío: creación de orden → construcción de mensaje → llamada a Twilio API → persistencia de registro en BD. Requiere 5 casos de prueba de integración con mock de Twilio y validación de relaciones ORM. |
+| FR 18.1: Controlar acceso administrativo al historial de ventas | Integración + E2E API | Valida que solo usuarios con rol admin puedan acceder a endpoints de historial, métricas y registro de ventas manuales. Requiere 4 casos de prueba que validen autorización en diferentes endpoints. |
+| FR 18.2: Filtrar historial de ventas por criterios | Integración + E2E API | Valida filtros por fecha de creación, fecha de servicio, y método de entrega. Requiere 4 casos de prueba que validen queries dinámicas a BD y rechazo de parámetros inválidos. |
+| FR 18.3: Generar agregaciones y métricas de ventas | Integración + E2E API | Valida que se retornen agregaciones correctas (sum, count, average) y desglose por método de entrega. Requiere 1 caso de prueba que valide cálculos sobre datos persistidos. |
+| FR 18.4: Registrar ventas manuales con items | Integración + E2E API | Valida la creación de ventas manuales con múltiples items, validación de duplicados, cálculo de totales, y que se reflejen inmediatamente en historial y métricas. Requiere 4 casos de prueba que validen transacciones complejas. |
+| FR 18.5: Validar reglas de dominio en pedidos | Integración | Valida que pedidos con delivery_method="delivery" requieran dirección, y que pedidos scheduled requieran fecha futura. Requiere 2 casos de prueba que validen restricciones de negocio. |
