@@ -2,15 +2,17 @@
 
 ## 1.1 Presupuesto Pre-Operación
 
-Supuesto para estimación de desarrollo inicial: 2 meses de construcción y puesta en marcha.
+Supuesto para estimacion de desarrollo inicial: 2 meses de construccion y puesta en marcha.
+Tarifa de trabajo usada: 17.000 COP/hora.
+Dedicacion estimada por desarrollador: 9 horas/semana (6 por fuera + 3 de clase), equivalente a 36 horas/mes.
 
 | RUBROS | UNIDAD | COSTO UNITARIO (COP) | CANTIDAD | SUBTOTAL (COP) |
 |---|---:|---:|---:|---:|
-| PERSONAL (desarrollador fullstack) | mes-persona | 2.500.000 | 6 (3 dev x 2 meses) | 15.000.000 |
+| PERSONAL (desarrollador fullstack) | mes-persona | 612.000 | 6 (3 dev x 2 meses) | 3.672.000 |
 | LICENCIAS ACTIVOS DIGITALES (dominio y pruebas en despliegue) | paquete pre-lanzamiento | 120.000 | 1 | 120.000 |
 | REGISTRO DE PROPIEDAD INTELECTUAL (marca) | tramite | 1.300.000 | 1 | 1.300.000 |
-| PUBLICIDAD (campaña de lanzamiento) | campaña | 600.000 | 1 | 600.000 |
-| **TOTAL** |  |  |  | **17.020.000** |
+| PUBLICIDAD (campana de lanzamiento) | campana | 600.000 | 1 | 600.000 |
+| **TOTAL** |  |  |  | **5.692.000** |
 
 ## 1.2 Presupuesto de la Operación
 
