@@ -14,8 +14,6 @@
 | HU7: Recibir confirmación del pedido | Consultar notificaciones de una orden | HTTP 200, order.notifications.all() retorna 2, filtro por status retorna 1 | HTTP 200, order.notifications.all() retorna 2, filtro por status retorna 1 |
 | HU7: Recibir confirmación del pedido | Omitir notificación para pedido manual | HTTP 200, status="skipped", no se llama API Twilio, error_message contiene "manual" | HTTP 200, status="skipped", no se llama API Twilio, error_message contiene "manual" |
 | HU7: Recibir confirmación del pedido | Validar relación ForeignKey con Order | HTTP 200, OrderNotification se asocia correctamente con Order, relación bidireccional funciona | HTTP 200, OrderNotification se asocia correctamente con Order, relación bidireccional funciona |
-| **Historia de Usuario Asociada** | **Nombre Caso de Prueba** | **Resultado Esperado** | **Resultado Obtenido** |
-|----------------------------------|---------------------------|-------------------------|-----------------------|
 | HU18: Visualizar historial de ventas | Historial de ventas requiere rol admin | Usuario no-admin: HTTP 403, admin: HTTP 200 | Usuario no-admin: HTTP 403, admin: HTTP 200 |
 | HU18: Visualizar historial de ventas | Métricas de ventas requiere rol admin | Usuario no-admin: HTTP 403, admin: HTTP 200 con agregaciones | Usuario no-admin: HTTP 403, admin: HTTP 200 con agregaciones |
 | HU18: Visualizar historial de ventas | Registro de venta manual requiere admin | Usuario no-admin: HTTP 403, admin: HTTP 201 | Usuario no-admin: HTTP 403, admin: HTTP 201 |
