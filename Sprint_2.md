@@ -99,9 +99,7 @@ Estimado mensual total (costos fijos + Twilio + pasarela):
 | **R12** - Dependencia proveedores | Poco Probable | Crítico | **Riesgo Moderado** | Los proveedores terceros son confiables, pero el impacto es crítico si fallan. Se mitiga con SLAs. |
  
 ## Matriz RACI
- 
-Matriz RACI (R: Responsible, A: Accountable, C: Consulted, I: Informed).
- 
+
 | Actividad de gestión de riesgos | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder | Dueño del Restaurante (DR) |
 |---|---|---|---|---|---|
 | 1. Identificar riesgos | A | R | C | I | C |
@@ -113,7 +111,6 @@ Matriz RACI (R: Responsible, A: Accountable, C: Consulted, I: Informed).
 | 7. Ejecutar planes de contingencia | R | R | R | C | C |
 | 8. Comunicar estado de riesgos | A | R | C | C | C |
  
-**Leyenda:**
 - **R (Responsible):** Quién ejecuta la tarea
 - **A (Accountable):** Quién es responsable final del resultado
 - **C (Consulted):** Quién brinda información o perspectiva
