@@ -335,90 +335,165 @@ Después de identificar y analizar los riesgos del proyecto, se propone al menos
 - **Consultado (C):** Product Owner, Stakeholder
 
 
-#  Protocolo Pruebas de Usabilidad  
-Empanadas Caucanas Express - Sistema de Pedidos en Línea  
+# Protocolo de Pruebas de Usabilidad  
+**Empanadas Caucanas Express – Sistema de Pedidos en Línea**
 
-##  Protocolo
+---
 
-Se planifican pruebas de usabilidad con usuarios finales del sistema, considerando los siguientes perfiles:
+## Objetivo Principal
+Evaluar la usabilidad de la plataforma e-commerce de Empanadas Caucanas Express, con el fin de garantizar una experiencia **eficaz, eficiente y satisfactoria** para los diferentes tipos de usuarios: clientes, administradores y repartidores.
 
-- Clientes finales  
-- Administradores del restaurante  
-- Repartidores  
+---
 
-El objetivo es evaluar la **facilidad de uso, eficiencia y satisfacción** del sistema en tareas reales.
+## Metodología
+Se plantea realizar pruebas de usabilidad con usuarios representativos de cada rol, asignándoles tareas reales dentro del sistema. Durante la ejecución se evaluarán métricas como:
 
-##  Tareas
-###  Cliente Final
-- Explorar el catálogo de productos  
-- Buscar un producto específico  
-- Agregar productos al carrito  
-- Modificar cantidades en el carrito  
-- Programar pedido (inmediato o futuro)  
-- Ingresar datos de entrega  
-- Confirmar pedido  
-
-###  Cliente Recurrente
-- Iniciar sesión  
-- Seleccionar productos desde historial  
-- Programar pedido futuro  
-- Confirmar pedido  
-- Consultar pedidos realizados  
-
-###  Administrador
-- Iniciar sesión  
-- Acceder al panel de administración  
-- Crear/editar productos  
-- Gestionar catálogo  
-- Visualizar pedidos  
-- Asignar pedidos a repartidores  
-
-### Repartidor
-- Iniciar sesión  
-- Consultar pedidos asignados  
-- Ver detalles del pedido  
-- Actualizar estado del pedido  
-- Confirmar entrega  
-
-### Validación de tareas
-
-- ¿Las tareas están redactadas de forma comprensible?  
-
-- ¿Las tareas representan objetivos reales del usuario?  
-
-##  Hipótesis y Preguntas
-
-###  Hipótesis
-
-- Los usuarios podrán completar las tareas principales sin asistencia  
-- La interfaz será intuitiva para usuarios con conocimientos básicos  
-- El flujo de compra será rápido y sin fricción  
-- Los administradores podrán gestionar el sistema sin dificultad  
-- Los repartidores podrán acceder rápidamente a la información crítica  
-
-###  Preguntas de investigación
-
-- ¿Los usuarios pueden completar un pedido sin ayuda?  
-- ¿Existen puntos de confusión en el flujo de compra?  
-- ¿Es clara la diferencia entre pedido inmediato y programado?  
-- ¿Los administradores encuentran fácilmente las funciones clave?  
-- ¿Los repartidores acceden rápidamente a la información necesaria?  
-
-###  Criterios de evaluación
-
-- Tiempo para completar tareas  
+- Tiempo de ejecución  
 - Tasa de éxito  
 - Número de errores  
 - Número de clics  
 - Nivel de satisfacción del usuario  
 
-### Validación
+---
 
-- ¿Las hipótesis están formuladas con base en el diseño o supuestos previos?  
+## Hipótesis, Tareas y Validación
 
-- ¿Las preguntas de investigación están alineadas con las tareas?  
+---
 
-- ¿Los criterios de evaluación son medibles?  
+### Hipótesis #1: Flujo de compra eficiente para cliente nuevo
+
+**Hipótesis**  
+Si el flujo de compra está correctamente estructurado y es intuitivo, los usuarios podrán realizar un pedido completo sin ayuda, en menos de **5 minutos**, sin cometer errores críticos.
+
+**Tarea #1**  
+**Escenario:** Desea realizar un pedido de empanadas desde la plataforma por primera vez.  
+
+**Instrucción:**  
+- Explorar el catálogo  
+- Seleccionar productos  
+- Agregarlos al carrito  
+- Ingresar datos de entrega  
+- Confirmar el pedido  
+
+**Preguntas previas**  
+- ¿Cómo realiza actualmente pedidos de comida a domicilio?  
+
+**Preguntas posteriores**  
+- ¿Tuvo dificultades en algún paso? ¿Cuál?  
+- ¿El proceso le pareció claro o confuso?  
+
+**Criterios de validación**  
+- 4 de 5 usuarios completan la tarea sin ayuda  
+- 4 de 5 usuarios lo hacen en menos de 5 minutos  
+- Menos de 2 errores por usuario  
+
+---
+
+### Hipótesis #2: Claridad entre pedido inmediato y programado
+
+**Hipótesis**  
+Si la interfaz diferencia claramente entre pedido inmediato y programado, los usuarios seleccionarán correctamente el tipo de pedido sin confusión.
+
+**Tarea #2**  
+**Escenario:** Desea programar un pedido para recoger mañana a las 5:00 p.m.  
+
+**Instrucción:**  
+Seleccionar la opción correcta y configurar el pedido programado.
+
+**Preguntas previas**  
+- ¿Ha realizado pedidos programados antes?  
+
+**Preguntas posteriores**  
+- ¿Le resultó clara la diferencia entre las opciones?  
+
+**Criterios de validación**  
+- 4 de 5 usuarios seleccionan correctamente pedido programado  
+- 0 errores críticos en la selección  
+- Tiempo menor a 1 minuto para elegir opción  
+
+---
+
+### Hipótesis #3: Gestión eficiente del carrito de compras
+
+**Hipótesis**  
+Si el carrito es claro y fácil de usar, los usuarios podrán modificar productos sin errores.
+
+**Tarea #3**  
+**Escenario:** Desea cambiar la cantidad de productos antes de confirmar su pedido.  
+
+**Instrucción:**  
+- Modificar cantidades  
+- Eliminar un producto  
+- Revisar el total  
+
+**Preguntas posteriores**  
+- ¿Le resultó fácil modificar el carrito?  
+
+**Criterios de validación**  
+- 4 de 5 usuarios completan la tarea sin errores  
+- Tiempo menor a 1 minuto  
+- Sin confusión en el total del pedido  
+
+---
+
+### Hipótesis #4: Usabilidad del panel de administración
+
+**Hipótesis**  
+Si el panel administrativo tiene una estructura clara, los administradores podrán gestionar productos y pedidos sin dificultad.
+
+**Tarea #4**  
+**Escenario:** Necesita agregar un nuevo producto al catálogo.  
+
+**Instrucción:**  
+- Iniciar sesión  
+- Crear un producto  
+- Editar su información  
+
+**Preguntas posteriores**  
+- ¿Encontró fácilmente las funciones?  
+
+**Criterios de validación**  
+- 3 de 5 usuarios completan la tarea sin ayuda  
+- Tiempo menor a 2 minutos  
+- Sin errores críticos  
+
+---
+
+### Hipótesis #5: Acceso rápido a información para repartidores
+
+**Hipótesis**  
+Si la interfaz del repartidor muestra información clara y priorizada, podrá acceder rápidamente a los datos del pedido.
+
+**Tarea #5**  
+**Escenario:** Tiene un pedido asignado para entrega.  
+
+**Instrucción:**  
+- Consultar pedidos asignados  
+- Revisar dirección  
+- Marcar como entregado  
+
+**Preguntas posteriores**  
+- ¿La información fue suficiente para realizar la entrega?  
+
+**Criterios de validación**  
+- 4 de 5 usuarios encuentran la información en menos de 30 segundos  
+- 0 errores en actualización del estado  
+- Navegación sin confusión  
+
+---
+
+### Hipótesis #6: Satisfacción general del usuario
+
+**Hipótesis**  
+Si el sistema es usable e intuitivo, los usuarios tendrán un nivel de satisfacción alto.
+
+**Validación (SUS)**  
+Se aplicará el cuestionario SUS (System Usability Scale).
+
+**Criterios de validación**  
+- Puntaje SUS ≥ 68%  
+
+---
 
 # Pruebas Automáticas de Software
 
