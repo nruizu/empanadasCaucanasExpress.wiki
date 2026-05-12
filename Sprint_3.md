@@ -3,6 +3,7 @@
 # Resultados Pruebas de Usabilidad
 
 # Manual de Usuario
+El manual de usuario se encuentra [aquí](https://drive.google.com/file/d/1C9RrKYpppqpr6YXzIwYqFOCCVLNLVdIc/view?usp=sharing).
 
 # Despliegue de la Aplicación
 
