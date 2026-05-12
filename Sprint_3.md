@@ -12,12 +12,12 @@ Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba 
 Funcionalidad (FR) | Tipo de Prueba | Justificacion
 -- | -- | --|
 FR 21.1: Pago contra entrega | Unitaria | Cambia estado a PAGO CONTRA ENTREGA sin requerir comprobante
-FR 21.2: Pago online | Unitaria | Debe mostrar QR, cuenta bancaria y upload de comprobante
+FR 21.2: Pago online | Integración | Debe mostrar QR, cuenta bancaria y upload de comprobante
 FR 21.3: Visualizar datos de pago | Integracion | QR, cuenta y llave deben mostrarse correctamente
 FR 21.4: Subir comprobante valido | Unitaria | Debe almacenar archivo correctamente
 FR 21.5: Subir archivo invalido | Unitaria | Debe rechazar formatos no permitidos
 FR 21.6: Sin comprobante | Unitaria | No permite confirmar pago online sin evidencia
-FR 21.7: Error de conexion | Unitaria | No debe perder el estado del pedido
+FR 21.7: Error de conexion | Integración | No debe perder el estado del pedido
 FR 21.8: Aprobacion sin revision | Unitaria | Debe obligar a ver comprobante antes de aprobar
 
 
