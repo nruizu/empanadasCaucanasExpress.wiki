@@ -727,8 +727,8 @@ FR 21.8: Aprobacion sin revision | Unitaria | Debe obligar a ver comprobante ant
 
 # Despliegue de la aplicación
 
-Despliegue aplicación frontend: https://empanadas-caucanas-express.vercel.app/
-Despliegue aplicación backend: https://empanadascaucanasexpress-production.up.railway.app/admin/auth/user/
+* Despliegue aplicación frontend: https://empanadas-caucanas-express.vercel.app/
+* Despliegue aplicación backend: https://empanadascaucanasexpress-production.up.railway.app/admin/auth/user/
 
 ### Arquitectura de Despliegue
 
