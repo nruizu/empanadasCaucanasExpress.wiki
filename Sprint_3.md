@@ -711,8 +711,6 @@ Esfuerzo: MEDIO (5-8 puntos)
 # Manual de Usuario
 El manual de usuario se encuentra [aquí](https://drive.google.com/file/d/1C9RrKYpppqpr6YXzIwYqFOCCVLNLVdIc/view?usp=sharing).
 
-# Despliegue de la Aplicación
-
 # Casos de Prueba diseñados y pruebas ejecutados
 Para ver todos los casos de prueba del sprint, puede ir aquí: [Casos de prueba Sprint-03](CasosDePrueba3).
 
@@ -727,7 +725,7 @@ FR 21.6: Sin comprobante | Unitaria | No permite confirmar pago online sin evide
 FR 21.7: Error de conexion | Integración + E2E| No debe perder el estado del pedido
 FR 21.8: Aprobacion sin revision | Unitaria | Debe obligar a ver comprobante antes de aprobar
 
-# Despliegue
+# Despliegue de la aplicación
 
 ### Arquitectura de Despliegue
 
