@@ -727,7 +727,84 @@ FR 21.6: Sin comprobante | Unitaria | No permite confirmar pago online sin evide
 FR 21.7: Error de conexion | Integración + E2E| No debe perder el estado del pedido
 FR 21.8: Aprobacion sin revision | Unitaria | Debe obligar a ver comprobante antes de aprobar
 
+# Despliegue
 
+### Arquitectura de Despliegue
+
+La aplicación fue desplegada utilizando una arquitectura desacoplada, separando frontend y backend en diferentes plataformas cloud para facilitar el despliegue y la administración del sistema.
+
+La distribución final quedó estructurada de la siguiente manera:
+
+- Frontend desplegado en Vercel.
+- Backend desplegado en Railway.
+- Repositorio organizado como monorepo con separación entre frontend y backend.
+
+---
+
+## Despliegue del Backend
+
+El backend desarrollado con Django y Django REST Framework fue desplegado en Railway utilizando contenedores Docker.
+
+Durante el proceso se configuró el servicio para:
+
+- Construir automáticamente la imagen del backend.
+- Ejecutar las migraciones de base de datos al iniciar.
+- Inicializar los datos base necesarios para el sistema.
+- Crear automáticamente el usuario administrador.
+- Exponer el servidor mediante una URL pública accesible desde internet.
+
+También se configuraron las variables de entorno necesarias para el funcionamiento del sistema, incluyendo seguridad, hosts permitidos y credenciales administrativas.
+
+Finalmente, se habilitó la comunicación entre frontend y backend mediante configuración de CORS y CSRF para permitir solicitudes seguras desde el dominio de Vercel.
+
+---
+
+## Despliegue del Frontend
+
+El frontend desarrollado con Next.js fue desplegado en Vercel.
+
+El despliegue se configuró para:
+
+- Detectar automáticamente cambios realizados en el repositorio.
+- Compilar el proyecto en producción.
+- Generar una versión optimizada de la aplicación.
+- Publicar automáticamente los cambios después de cada actualización.
+
+Además, se configuraron variables de entorno para conectar el frontend con la API desplegada en Railway.
+
+---
+
+## Flujo de Despliegue
+
+### Backend
+
+1. Se realiza push de cambios al repositorio.
+2. Railway detecta automáticamente los cambios.
+3. Railway construye nuevamente el contenedor.
+4. El backend ejecuta inicialización y migraciones.
+5. El servicio queda disponible mediante una URL pública.
+
+---
+
+### Frontend
+
+1. Se realiza push de cambios al repositorio.
+2. Vercel detecta automáticamente la actualización.
+3. Se ejecuta el proceso de compilación del frontend.
+4. Vercel publica automáticamente la nueva versión en producción.
+
+---
+
+## Resultado Final
+
+El sistema quedó desplegado exitosamente con:
+
+- Frontend accesible públicamente desde Vercel.
+- Backend funcionando en Railway.
+- Comunicación funcional entre frontend y backend mediante API REST.
+- Sistema de autenticación operativo.
+- Gestión de pedidos y administración funcionando correctamente.
+- Infraestructura preparada para futuras mejoras y escalabilidad.
 
 
 
