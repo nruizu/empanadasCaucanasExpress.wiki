@@ -672,6 +672,9 @@ Esfuerzo: MEDIO (5-8 puntos)
  
 ## 13. Datos del Evaluador
  
+<img width="900" height="1600" alt="179430e3-a870-4a9c-9496-d3dd1eecd9b5" src="https://github.com/user-attachments/assets/31eba958-66d1-409f-bdab-f7a82752ec06" />
+
+
 | Campo | Valor |
 |-------|-------|
 | Fecha de Evaluación | Mayo 15, 2026 |
